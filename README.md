@@ -14,6 +14,7 @@
 [![Git](https://img.shields.io/badge/Git-2.33%2B-F0522D?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
 [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0-141511?style=flat-square)](https://www.conventionalcommits.org/)
 [![License](https://img.shields.io/badge/License-MIT-141511?style=flat-square)](./LICENSE)
+[![Version](https://img.shields.io/badge/Version-v1.2.0-2846E8?style=flat-square)](https://github.com/WeatherCore/Commit-Message-Assistant/releases)
 
 [快速开始](#quick-start) · [架构总览](#architecture) · [功能全景](#features) · [安全边界](#safety) · [项目结构](#structure)
 
