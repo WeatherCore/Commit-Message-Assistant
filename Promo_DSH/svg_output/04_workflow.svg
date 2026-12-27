@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F6F4ED" />
+  <g id="eyebrow" data-pptx-role="footer" data-pptx-bounds="64 43 228.48 20.4">
+    <text x="64" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.3" font-weight="normal" font-style="normal" fill="#141511">02</text>
+    <line x1="108" y1="56" x2="142" y2="56" fill="none" stroke="#141511" stroke-width="1.2" stroke-opacity="1" />
+    <text x="154" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="normal" font-style="normal" fill="#141511">HOW IT WORKS</text>
+  </g>
+  <g id="workflow-heading" data-pptx-bounds="62 86 1003.84 135.52" font-style="normal" text-anchor="start">
+    <text x="62" y="133.6" font-size="56" font-weight="bold" fill="#141511">一次触发，<tspan x="62" dy="68.32" data-paragraph-soft-break="0" data-paragraph-line-break="1">四步走完。</tspan></text>
+    <text x="786" y="144.7" font-size="22" font-weight="normal" fill="#565952">采集只读，规范常驻。<tspan x="786" dy="36.96" data-paragraph-soft-break="0" data-paragraph-line-break="1">先给清单，再谈是否提交。</tspan></text>
+  </g>
+  <g id="timeline" data-pptx-bounds="63.4 230 1153.2 124.4">
+    <line x1="64" y1="316" x2="1216" y2="316" fill="none" stroke="#D3D1C7" stroke-width="1.2" stroke-opacity="1" />
+    <text x="64" y="279.3" font-size="58" font-family="Consolas" text-anchor="start" letter-spacing="-1.5" font-weight="normal" font-style="normal" fill="#141511">01</text>
+    <rect x="64" y="311" width="38" height="10" fill="#2846E8" stroke="none" />
+    <text x="64" y="348.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#2846E8">TRIGGER</text>
+    <text x="336" y="279.3" font-size="58" font-family="Consolas" text-anchor="start" letter-spacing="-1.5" font-weight="normal" font-style="normal" fill="#141511">02</text>
+    <rect x="336" y="311" width="38" height="10" fill="#2846E8" stroke="none" />
+    <text x="336" y="348.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#2846E8">COLLECT</text>
+    <text x="636" y="279.3" font-size="58" font-family="Consolas" text-anchor="start" letter-spacing="-1.5" font-weight="normal" font-style="normal" fill="#141511">03</text>
+    <rect x="636" y="311" width="38" height="10" fill="#2846E8" stroke="none" />
+    <text x="636" y="348.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#2846E8">COMPOSE</text>
+    <text x="980" y="279.3" font-size="58" font-family="Consolas" text-anchor="start" letter-spacing="-1.5" font-weight="normal" font-style="normal" fill="#141511">04</text>
+    <rect x="980" y="311" width="38" height="10" fill="#A92F17" stroke="none" />
+    <text x="980" y="348.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#A92F17">DECIDE</text>
+  </g>
+  <g id="step-trigger" data-pptx-bounds="64 372 236 216">
+    <rect x="64" y="372" width="236" height="60" fill="#2846E8" stroke="none" />
+    <text x="182" y="411" font-size="24" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">帮我写提交信息</text>
+    <text x="64" y="517" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2D28">在 Git 仓库里，<tspan x="64" dy="32" data-paragraph-soft-break="0" data-paragraph-line-break="1">有未提交改动时，</tspan><tspan x="64" dy="32" data-paragraph-soft-break="0" data-paragraph-line-break="1">说一句。</tspan></text>
+  </g>
+  <g id="step-collect" data-pptx-bounds="336 368 269.78 249.14" font-weight="normal" font-style="normal" text-anchor="start">
+    <text x="336" y="382.45" font-size="17" font-family="Consolas" fill="#1A1917"><tspan x="336" dy="0"><tspan fill="#141511" font-weight="bold">M </tspan><tspan fill="#2B2D28">src/auth/login_service.py</tspan></tspan></text>
+    <text x="336" y="413.45" font-size="17" font-family="Consolas" fill="#1A1917"><tspan x="336" dy="0"><tspan fill="#2846E8" font-weight="bold">A </tspan><tspan fill="#2B2D28">src/auth/email_login.py</tspan></tspan></text>
+    <text x="336" y="444.45" font-size="17" font-family="Consolas" fill="#1A1917"><tspan x="336" dy="0"><tspan fill="#A92F17" font-weight="bold">R </tspan><tspan fill="#2B2D28">legacy.js → archive</tspan></tspan></text>
+    <text x="336" y="481.45" font-size="17" font-family="Consolas" letter-spacing="0" fill="#2846E8">READ-ONLY / NO WRITES</text>
+    <text x="336" y="518.15" font-size="19" fill="#2B2D28" data-pptx-reflow-width="260">只读 Git 命令取回每个改<tspan x="336" dy="30.78" data-paragraph-join-space="0">动文件；</tspan><tspan x="336" dy="30.78" data-paragraph-soft-break="0" data-paragraph-line-break="1">大文件、二进制与冲突先</tspan><tspan x="336" dy="30.78" data-paragraph-join-space="0">被识别。</tspan></text>
+  </g>
+  <g id="step-compose" data-pptx-bounds="635.45 365.45 305.1 222.35">
+    <rect x="636" y="366" width="304" height="62" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="1.1" />
+    <rect x="636" y="366" width="5" height="62" fill="#2846E8" stroke="none" />
+    <text x="660" y="404.5" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="660" dy="0"><tspan font-family="Consolas" font-weight="bold" fill="#2846E8">feat(auth): </tspan><tspan font-weight="bold" fill="#141511">增加邮箱登录</tspan></tspan></text>
+    <text x="636" y="481.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="0" font-weight="normal" font-style="normal" fill="#2846E8">READ SPEC / WRITE MESSAGE</text>
+    <text x="636" y="518.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2D28">读规范与示例，<tspan x="636" dy="31.2" data-paragraph-soft-break="0" data-paragraph-line-break="1">逐文件写 message 与理由；</tspan><tspan x="636" dy="31.2" data-paragraph-soft-break="0" data-paragraph-line-break="1">同构批量自动聚合。</tspan></text>
+  </g>
+  <g id="step-decide" data-pptx-bounds="980 364 235.75 240.14">
+    <rect x="980" y="366" width="22" height="22" fill="#F0522D" stroke="none" />
+    <text x="985" y="379.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">1</text>
+    <text x="1012" y="380.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">审批语义</text>
+    <rect x="980" y="402" width="22" height="22" fill="#F0522D" stroke="none" />
+    <text x="985" y="415.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">2</text>
+    <text x="1012" y="416.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">点名目标</text>
+    <line x1="991" y1="434" x2="991" y2="452" fill="none" stroke="#A92F17" stroke-width="2.2" stroke-opacity="1" />
+    <polygon fill="#A92F17" stroke="none" points="991,462 984,450 998,450" />
+    <text x="980" y="484.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#A92F17">才进入：add + commit</text>
+    <text x="980" y="537.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2D28" data-pptx-reflow-width="236">复制或微调。可选提交必须<tspan x="980" dy="29.97" data-paragraph-join-space="0">两把钥匙齐备；push 永远</tspan><tspan x="980" dy="29.97" data-paragraph-join-space="0">自己来。</tspan></text>
+  </g>
+  <g id="folio" data-pptx-role="footer" data-pptx-bounds="63.5 675.5 1153 30.5">
+    <line x1="64" y1="676" x2="1216" y2="676" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <text x="64" y="700.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.7" font-weight="normal" font-style="normal" fill="#565952">COMMIT MESSAGE ASSISTANT / A READ-ONLY COMMIT RITUAL</text>
+    <text x="1216" y="700.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#141511">04 / 13</text>
+  </g>
+</svg>

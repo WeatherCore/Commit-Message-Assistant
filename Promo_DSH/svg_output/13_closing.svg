@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="ending" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#2846E8" />
+  <g id="closing-top" data-pptx-role="footer" data-pptx-bounds="80 38 1120 19.2">
+    <rect x="80" y="43" width="10" height="10" fill="#DDEB5B" stroke="none" />
+    <text x="102" y="51.6" font-size="16" font-family="Consolas" text-anchor="start" letter-spacing="1.6" font-weight="normal" font-style="normal" fill="#FFFFFF" fill-opacity="0.9">COMMIT MESSAGE ASSISTANT / v1.2.0</text>
+    <text x="1200" y="50.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="1.4" font-weight="normal" font-style="normal" fill="#FFFFFF" fill-opacity="0.82">THE NEXT COMMIT IS YOURS</text>
+  </g>
+  <g id="closing-claim" data-pptx-bounds="78 112 782.28 234.4">
+    <rect x="80" y="112" width="72" height="6" fill="#DDEB5B" stroke="none" />
+    <text x="78" y="211.7" font-size="82" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">下一次 commit，</text>
+    <text x="78" y="317.7" font-size="82" text-anchor="start" font-weight="bold" font-style="normal" fill="#1A1917"><tspan x="78" dy="0"><tspan fill="#FFFFFF">让信息</tspan><tspan fill="#DDEB5B">配得上</tspan><tspan fill="#FFFFFF">改动。</tspan></tspan></text>
+  </g>
+  <g id="closing-copy" data-pptx-bounds="79.5 388 1121 64.5">
+    <text x="80" y="410.95" font-size="27" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">你只管改代码，提交信息交给它。</text>
+    <line x1="80" y1="452" x2="1200" y2="452" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.32" />
+  </g>
+  <a href="https://github.com/WeatherCore/Commit-Message-Assistant">
+    <g data-pptx-alt="Open the Commit Message Assistant GitHub repository" id="repo-cta" data-pptx-bounds="80 486 716 74">
+      <rect x="80" y="486" width="716" height="74" fill="#DDEB5B" stroke="none" />
+      <text x="108" y="524" font-size="20" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">github.com/WeatherCore/Commit-Message-Assistant</text>
+      <text x="756" y="525.1" font-size="26" text-anchor="end" font-weight="bold" font-style="normal" fill="#141511">↗</text>
+    </g>
+  </a>
+  <g id="closing-invite" data-pptx-bounds="836 488 292.68 97.4" font-weight="normal" font-style="normal" text-anchor="start">
+    <text x="836" y="506.7" font-size="22" fill="#FFFFFF">给个 Star，或转给总在纠结<tspan x="836" dy="35.64" data-paragraph-soft-break="0" data-paragraph-line-break="1">提交信息的同事。</tspan></text>
+    <text x="836" y="580.325" font-size="14.5" font-family="Consolas" letter-spacing="1" fill="#DDEB5B">INSTALL / TRIGGER / PASTE</text>
+  </g>
+  <g id="closing-folio" data-pptx-role="footer" data-pptx-bounds="79.5 649.5 1121 32.5">
+    <line x1="80" y1="650" x2="1200" y2="650" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.3" />
+    <text x="80" y="676.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.8" font-weight="normal" font-style="normal" fill="#FFFFFF" fill-opacity="0.82">READ-ONLY BY DEFAULT · NEVER PUSHES</text>
+    <text x="1200" y="676.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#FFFFFF" fill-opacity="0.9">13 / 13</text>
+  </g>
+</svg>

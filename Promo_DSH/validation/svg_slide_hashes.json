@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "hashes": {
+    "svg_output/01_cover.svg": "212160ec96190be68330471709f48b9c34d77395f6c05e7e99f66b212da8e275",
+    "svg_output/02_hook.svg": "82a3a98a2df5cc75cf492c072f020009869270353f249507f2a6c592adcc48df",
+    "svg_output/03_promise.svg": "43739b8a7fcbf3c301370b635a0a19dc89b4fcc1380120ad1c17f2ba06142810",
+    "svg_output/04_workflow.svg": "bc9c4851fff06604fc7a5009f033f83c8c62b105a480097561fc751161d4f471",
+    "svg_output/05_similar_group.svg": "d126d0107dca8213cb5d712c766395e5a6e2742ab85d2e799e342ff44e1672ac",
+    "svg_output/06_commit_groups.svg": "31fc1fd4be4fa57b1d0b027d1cd538fbe6960e334f06d2b52c3e3e99303aca50",
+    "svg_output/07_boundaries.svg": "115d3f426b523ea6d13c37831f028c86083a6fbe935fc8c0fe049446c3a635b8",
+    "svg_output/08_safety.svg": "37640783d5234c1fe02b0ed49514535cc38aa24498ad7023ba216bcdbb4fb523",
+    "svg_output/09_interlude.svg": "5030d73bae2083845ca18f9906e1997b5f4b6ab7c894157dc31ccc263312b417",
+    "svg_output/10_conventions.svg": "e472bb278e26ee0272e6fcf8fe94913b66548e535f0ba333acda65ca3080d887",
+    "svg_output/11_start.svg": "f5739c19ecbe14b103f421cf8ea004d2fef2d198c4ca91fb85d5479911c7f782",
+    "svg_output/12_selftest.svg": "85231341f4da7fa5cecbc8ed6df80b0a281275ada9560e94ceab0c0556a66dbc",
+    "svg_output/13_closing.svg": "0d7be784f7ff5114086ac54ec8723608df26cea46fc50365295837935cc0be46"
+  }
+}

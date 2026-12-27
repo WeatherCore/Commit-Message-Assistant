@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#F6F4ED"/>
+<text x="44" y="62" font-family="Consolas" font-size="18" fill="#565952">A / Source Han Serif SC Heavy</text>
+<text x="42" y="148" font-family="Source Han Serif SC Heavy" font-size="82" fill="#141511">先让改动说清楚。</text>
+<text x="44" y="199" font-family="Consolas" font-size="18" fill="#565952">B / Noto Serif SC 900</text>
+<text x="42" y="282" font-family="Noto Serif SC" font-weight="900" font-size="82" fill="#141511">先让改动说清楚。</text>
+<text x="44" y="331" font-family="Consolas" font-size="18" fill="#565952">C / SimSun bold</text>
+<text x="42" y="414" font-family="SimSun" font-weight="bold" font-size="82" fill="#141511">先让改动说清楚。</text>
+<text x="44" y="463" font-family="Consolas" font-size="18" fill="#565952">D / Microsoft YaHei bold</text>
+<text x="42" y="546" font-family="Microsoft YaHei" font-weight="bold" font-size="82" fill="#141511">先让改动说清楚。</text>
+<text x="44" y="595" font-family="Consolas" font-size="18" fill="#565952">E / Noto Serif SC 700</text>
+<text x="42" y="678" font-family="Noto Serif SC" font-weight="700" font-size="82" fill="#141511">先让改动说清楚。</text>
+</svg>

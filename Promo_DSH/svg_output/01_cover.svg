@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F6F4ED" />
+  <g id="masthead" data-pptx-role="footer" data-pptx-bounds="64 43 1152 21.6">
+    <rect x="64" y="49" width="10" height="10" fill="#2846E8" stroke="none" />
+    <text x="86" y="58.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="1.8" font-weight="normal" font-style="normal" fill="#141511">COMMIT MESSAGE ASSISTANT</text>
+    <text x="1216" y="58.3" font-size="18" font-family="Consolas" text-anchor="end" letter-spacing="1" font-weight="normal" font-style="normal" fill="#565952">PROMO EDITION / v1.2.0</text>
+  </g>
+  <g id="hero-title" data-pptx-bounds="62 143 493.26 321.6" font-size="93" font-style="normal" text-anchor="start">
+    <text x="62" y="222.05" font-weight="bold" fill="#141511">提交之前，</text>
+    <text x="62" y="327.05" font-weight="bold" fill="#141511">先让改动</text>
+    <text x="62" y="432.05" font-weight="normal" fill="#1A1917"><tspan x="62" dy="0"><tspan font-weight="bold" fill="#141511">说清楚</tspan><tspan font-weight="bold" fill="#F0522D">。</tspan></tspan></text>
+  </g>
+  <g id="hero-deck" data-pptx-bounds="62 524 480.28 126">
+    <line x1="64" y1="526" x2="132" y2="526" fill="none" stroke="#2846E8" stroke-width="4" stroke-opacity="1" />
+    <text x="64" y="563.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="1.1" font-weight="normal" font-style="normal" fill="#2846E8">COMMIT MESSAGE ASSISTANT</text>
+    <text x="64" y="601.25" font-size="25" text-anchor="start" font-weight="normal" font-style="normal" fill="#141511">为每个改动文件写好可粘贴的提交信息，<tspan x="64" dy="40" data-paragraph-soft-break="0" data-paragraph-line-break="1">再告诉你：哪些改动本该一起提交。</tspan></text>
+  </g>
+  <g id="hero-sculpture" data-pptx-bounds="771.15 123 508.85 516.6">
+    <circle cx="1036" cy="373" r="228" fill="#E8ECF7" stroke="none" />
+    <path fill="#D3D1C7" stroke="none" fill-opacity="0.9" d="M 1036 123 A 250 250 0 0 1 1036 623 A 250 250 0 0 1 1036 123 Z M 1036 124 A 249 249 0 0 0 1036 622 A 249 249 0 0 0 1036 124 Z" />
+    <g id="redline-stack" transform="rotate(-7 1030 390)">
+      <rect x="856" y="205" width="338" height="52" fill="#F6F4ED" stroke="#141511" stroke-width="1.2" />
+      <text x="876" y="234.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="876" dy="0"><tspan fill="#A92F17" font-weight="bold">− </tspan><tspan fill="#565952">if (error) return null</tspan></tspan></text>
+      <rect x="832" y="276" width="420" height="60" fill="#F0522D" stroke="none" />
+      <text x="854" y="308.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="854" dy="0"><tspan fill="#141511" font-weight="bold">+ </tspan><tspan fill="#141511">2015.json … 2024.json × 10</tspan></tspan></text>
+      <rect x="792" y="354" width="512" height="114" fill="#2846E8" stroke="none" />
+      <text x="822" y="387.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="1.1" font-weight="normal" font-style="normal" fill="#FFFFFF" fill-opacity="0.8">COMMIT MESSAGE</text>
+      <text x="820" y="422.8" font-size="28" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="820" dy="0"><tspan font-family="Consolas" font-weight="bold" fill="#FFFFFF">feat(auth): </tspan><tspan font-weight="bold" fill="#FFFFFF">增加邮箱登录</tspan></tspan></text>
+      <rect x="1222" y="370" width="44" height="44" fill="#DDEB5B" stroke="none" />
+      <text x="1235" y="396.8" font-size="28" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">+</text>
+      <rect x="870" y="483" width="412" height="42" fill="#DDEB5B" stroke="#141511" stroke-width="1.1" />
+      <text x="890" y="508.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="0.15" font-weight="normal" font-style="normal" fill="#141511">SIMILAR_GROUP ×10 → ONE MESSAGE</text>
+    </g>
+    <text x="1216" y="633.3" font-size="18" font-family="Consolas" text-anchor="end" letter-spacing="0.5" font-weight="normal" font-style="normal" fill="#565952">FROM REDLINE TO A SINGLE LINE</text>
+  </g>
+  <g id="cover-folio" data-pptx-role="footer" data-pptx-bounds="63.5 675.5 1153 30.5">
+    <line x1="64" y1="676" x2="1216" y2="676" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <text x="64" y="700.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#565952">READ-ONLY BY DEFAULT · COMMITS ONLY AFTER APPROVAL · NEVER PUSHES</text>
+    <text x="1216" y="700.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#141511">01 / 13</text>
+  </g>
+</svg>

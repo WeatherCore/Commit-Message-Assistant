@@ -1,0 +1,275 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<base href="file:///D:/1/Commit-Message-Assistant/">
+<title>README preview</title>
+<style>
+:root{color-scheme:light} body{margin:0;background:#fff;color:#1f2328;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;font-size:16px;line-height:1.6}
+.markdown-body{max-width:1012px;margin:0 auto;padding:40px 32px 80px;}
+h1,h2,h3{font-weight:700;line-height:1.25;margin-top:24px;margin-bottom:16px;} h1{font-size:32px;border-bottom:1px solid #d1d9e0;padding-bottom:.3em} h2{font-size:24px;border-bottom:1px solid #d1d9e0;padding-bottom:.3em} h3{font-size:20px}
+p{margin-top:0;margin-bottom:16px} a{color:#0969da;text-decoration:none} a:hover{text-decoration:underline}
+img{max-width:100%;height:auto;box-sizing:content-box;} blockquote{margin:0 0 16px;padding:0 1em;color:#59636e;border-left:.25em solid #d1d9e0}
+code{background:#eff1f3;padding:.2em .4em;border-radius:6px;font-size:85%;font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace} pre{background:#f6f8fa;padding:16px;overflow:auto;border-radius:6px} pre code{background:none;padding:0;font-size:85%}
+table{border-collapse:collapse;display:block;max-width:100%;overflow:auto;margin-bottom:16px;font-variant:tabular-nums} th,td{border:1px solid #d1d9e0;padding:6px 13px;text-align:left} th{font-weight:600} tr:nth-child(2n){background:#f6f8fa}
+hr{height:.25em;padding:0;margin:24px 0;background:#d1d9e0;border:0} details{margin-bottom:16px} summary{cursor:pointer;font-weight:600} ul,ol{padding-left:2em} li+li{margin-top:.25em}
+</style></head><body><article class="markdown-body"><a id="details"></a></p>
+<h2>两个最懂项目的细节</h2>
+<h3>同构批量，不逐份凑数</h3>
+<p align="center">
+  <img src="assets/similar-groups.png" alt="十个同构 JSON 文件聚合成一条 commit message：代表详列、其余略、离群转详列" width="100%">
+</p>
+
+<p>年份切割的 JSON、批量导出的配置或同构脚本产物，路径归一化后同模式达到 <code>SIMILAR_GROUP_MIN = 3</code> 个，就标记为相似组。脚本只详列代表文件，其余留路径；新增、修改、改名三组使用同一套离群判据——与代表体量相差超过 <code>2×</code> 或不足 <code>½</code> 的成员转为详列。清单因此保持短，又不丢异常。</p>
+<h3>先给逐文件清单，再给提交建议</h3>
+<p align="center">
+  <img src="assets/commit-suggestions.png" alt="逐文件 message 之外，按同一逻辑变更给出提交分组建议；独立的文档不硬凑组" width="100%">
+</p>
+
+<p>逐文件 message 解决“每一行怎么写”；“提交建议”回答“哪些改动该在一起”。它优先按同一逻辑变更归组，其次是主题一致的相邻改动；相似组天然成组；独立的单文件不凑数，不进入建议节。建议最多收敛到 5 组，只是参考视图，<strong>最终怎么切由你决定</strong>。</p>
+<p><a id="safety"></a></p>
+<h2>安全边界</h2>
+<p align="center">
+  <img src="assets/safety-contract.png" alt="安全契约：默认只读；两把钥匙同时到位，才进入 apply_commits.py" width="100%">
+</p>
+<p align="center"><sub>图 02 · 默认只读；提交权始终在你手里。</sub></p>
+
+<p>这是本技能的最高优先级规则。采集只走只读白名单；提交仅在你给出双要件后，经 <code>apply_commits.py</code> 机械执行。</p>
+<blockquote>
+<p><strong>缺任一件 → 不猜、不写、回清单问你。</strong></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>默认允许（只读）</th>
+<th>审批后允许（仅 <code>apply_commits.py</code>）</th>
+<th>永久禁止（任何情况）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>git status</code></td>
+<td><code>git add &lt;显式路径&gt;</code>（脚本内）</td>
+<td><code>git add -A</code> / <code>git add .</code></td>
+</tr>
+<tr>
+<td><code>git diff</code></td>
+<td><code>git commit -m "&lt;message&gt;"</code>（脚本内）</td>
+<td><code>git push</code></td>
+</tr>
+<tr>
+<td><code>git diff --cached</code></td>
+<td>逐组串行、失败即停</td>
+<td><code>git commit --no-verify</code></td>
+</tr>
+<tr>
+<td><code>git diff --name-status</code></td>
+<td></td>
+<td><code>git merge</code> / <code>git rebase</code></td>
+</tr>
+<tr>
+<td><code>git log</code></td>
+<td></td>
+<td><code>git reset</code> / <code>git stash</code></td>
+</tr>
+<tr>
+<td><code>git show</code></td>
+<td></td>
+<td><code>git tag</code> / <code>--amend</code></td>
+</tr>
+<tr>
+<td><code>git ls-files</code></td>
+<td></td>
+<td><code>git checkout</code></td>
+</tr>
+<tr>
+<td><code>git rev-parse</code></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>git cat-file</code></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>脚本会只 add 显式路径，暂存区存在授权集之外的改动即停手（不代 reset），add 后核对<strong>暂存集 == 授权集</strong>；commit 失败原样转述报错并停止，后续组不执行，不重试、不 <code>--no-verify</code>。</p>
+<h3>可选 · 审批后代为提交</h3>
+<p>清单核对无误后，可以这样说：</p>
+<pre><code class="language-text">我已经仔细审批了，帮用户提交吧，按提交建议 1 和 3 执行
+</code></pre>
+<p>技能会把建议组写成临时计划，并调用 <code>scripts/apply_commits.py --approve ...</code>，逐组报告 hash 与剩余文件。未满足双要件（无审批语义，或未点名组号 / 路径 / 全部）→ 不猜，回到清单请你确认；push 无论怎么问都是手动。</p>
+<p><a id="conventions"></a></p>
+<h2>规范的默认值，也能一句话切换</h2>
+<p align="center">
+  <img src="assets/conventions.png" alt="Conventional Commits 的 11 种类型与默认语法：feat(auth): 增加邮箱登录" width="100%">
+</p>
+
+<p>默认遵循 Conventional Commits：type 英文小写、subject 中文短句；scope 只在能从目录结构可靠推断时给出，拿不准就省略。默认不写 body——多条变更收进 subject，细节放在独立理由里。内置 11 个常用 type：<code>feat</code> <code>fix</code> <code>docs</code> <code>style</code> <code>refactor</code> <code>perf</code> <code>test</code> <code>build</code> <code>ci</code> <code>chore</code> <code>revert</code>。</p>
+<table>
+<thead>
+<tr>
+<th>你说的话</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>（默认）</em></td>
+<td>type 英文 + 正文中文</td>
+</tr>
+<tr>
+<td>用英文</td>
+<td>type 与正文都用英文</td>
+</tr>
+<tr>
+<td>自由格式</td>
+<td>不加 type 前缀，直接中文描述</td>
+</tr>
+</tbody>
+</table>
+<p><a id="evidence"></a></p>
+<h2>自检与验证</h2>
+<p align="center">
+  <img src="assets/selftest.png" alt="自检覆盖：9 类场景、45 项断言，覆盖改动类型、双向聚合、只读性与提交安全" width="100%">
+</p>
+
+<p>自检不是口头承诺：<code>commit-message-assistant/tests/selftest.sh</code> 用临时仓库覆盖 <strong>9 个场景、45 项断言</strong>：</p>
+<ul>
+<li><strong>改动类型</strong>：新增、修改、删除、改名、合并冲突；</li>
+<li><strong>聚合判断</strong>：相似组聚合与不聚合、修改组离群、离群成员详列；</li>
+<li><strong>边界处理</strong>：字节帽、子目录根定位、字面 pathspec、文本含 <code>Binary files</code> 字样不误判为二进制；</li>
+<li><strong>改名 diff</strong>：紧凑 rename diff；改名同时带内容修改时输出改动行；</li>
+<li><strong>安全不变量</strong>：只读性断言、审批双要件、点名目标、暂存集核对、未授权暂存即停、hook 拒绝即停、后续组不执行。</li>
+</ul>
+<pre><code class="language-bash">bash commit-message-assistant/tests/selftest.sh
+</code></pre>
+<p>脚本的覆盖范围如上；实际执行结果以本地运行输出为准。自检需要 bash 环境，Windows 可用 Git Bash。</p>
+<p><a id="implementation"></a></p>
+<h2>项目结构与实现</h2>
+<pre><code class="language-text">.
+├── README.md
+├── LICENSE
+├── assets/                              # README 资源：封面、章节图与推广提案
+├── Promo_DSH/                           # 推广提案源项目（PPTX / PDF / 生成脚本 / 验收）
+└── commit-message-assistant/            # Skill 本体
+    ├── SKILL.md                         # 技能入口：触发、工作流、约束、校验
+    ├── scripts/
+    │   ├── collect_changes.py           # 只读采集：改动清单、截断、二进制、相似组
+    │   └── apply_commits.py             # 审批提交唯一入口：双要件、暂存集核对、逐组提交
+    ├── references/
+    │   ├── commit-conventions.md        # Conventional Commits type / scope 规则
+    │   └── message-style-guide.md       # 措辞、聚合、理由与提交建议格式
+    ├── examples/
+    │   └── sample-output.md             # 五种典型场景的示例输出
+    └── tests/
+        └── selftest.sh                  # 9 场景 45 断言的自检脚本
+</code></pre>
+<p>从 <a href="commit-message-assistant/SKILL.md">SKILL.md</a> 开始读；真实输出样例见 <a href="commit-message-assistant/examples/sample-output.md">sample-output.md</a>；措辞与分组规范见 <a href="commit-message-assistant/references/message-style-guide.md">message-style-guide.md</a>；type / scope 速查见 <a href="commit-message-assistant/references/commit-conventions.md">commit-conventions.md</a>；提交安全边界见 <a href="commit-message-assistant/scripts/apply_commits.py">apply_commits.py</a>。</p>
+<details open>
+<summary><b>完整能力矩阵与源码落点</b></summary>
+
+<br>
+
+| 能力 | 它解决什么 | 源码落点 |
+| --- | --- | --- |
+| **只读安全** | 采集仅调 `rev-parse` / `diff` / `ls-files` 等只读命令，未经审批零写操作 | `collect_changes.py` 全部 git 调用 |
+| **逐文件输出** | 每个改动文件一条单行 message + 一行功能级理由，直接复制粘贴 | `SKILL.md` Workflow §5 |
+| **相似文件聚合** | 同构批量文件识别为一组，聚合为一条 message；代表详列、其余略、离群详列 | `collect_changes.py` `find_similar_groups` |
+| **字节帽防大文件** | 行数截断之外再加 16KB 字节帽，单行压缩 JSON / minified JS 不会撑爆上下文 | `collect_changes.py` `trunc_bytes` |
+| **跨文件提交建议** | 清单末尾按“同一逻辑变更”给出提交分组建议 + 合并 message | `SKILL.md` Workflow §6 + `message-style-guide.md` |
+| **冲突权威判定** | `ls-files --unmerged` 枚举冲突文件，避免 `diff HEAD` 把冲突伪装成普通修改 | `collect_changes.py` `collect` |
+| **Conventional Commits** | type 英文前缀 + 中文正文；scope 按目录可靠推断，拿不准就省略 | `references/commit-conventions.md` |
+| **全类型覆盖** | 新增 / 修改 / 删除 / 改名 / 合并冲突，按类型分组、组内字母序 | `collect_changes.py` `parse_name_status` |
+| **全新仓库支持** | 无 HEAD 时自动 fallback 到 `git diff --cached`，staged 文件不丢失 | `collect_changes.py` `collect` |
+| **子目录调用支持** | 传仓库子目录时自动定位仓库根，路径语义与仓库根调用一致 | `collect_changes.py` `collect`（`--show-toplevel`） |
+| **大文件 & 二进制** | diff > 200 行截断前 80 行；新文件 > 300 行截断；二进制先读 8192 字节判定 | `collect_changes.py` `trunc_lines` / `is_binary` |
+| **删除文件轻量处理** | 删除文件只输出文件名与 HEAD 中行数，不输出冗长全量 diff | `collect_changes.py` `head_line_count` |
+| **审批安全脚本** | 双要件 + 暂存集核对 + 未授权暂存即停，由 `apply_commits.py` 机械执行 | `commit-message-assistant/scripts/apply_commits.py` |
+
+</details>
+
+<details open>
+<summary><b>常用可调阈值</b></summary>
+
+<br>
+
+`collect_changes.py` 顶部的阈值常量可按项目规模调整：
+
+| 常量 | 默认值 | 含义 |
+| --- | ---: | --- |
+| `LARGE_DIFF_LINES` | 200 | tracked 文件 diff 超过此行数则截断 |
+| `KEEP_DIFF_LINES` | 80 | 截断后保留的前 N 行 |
+| `UNTRACKED_FULL_LINES` | 300 | 新文件行数 ≤ 此值则读全文 |
+| `KEEP_UNTRACKED_LINES` | 80 | 新文件截断后保留的前 N 行 |
+| `MAX_BODY_BYTES` | 16384 | 文件体（diff / 新文件内容）字节上限，防单行超大文件 |
+| `MANY_FILES` | 50 | 改动文件超过此数则顶部加提醒 |
+| `SIMILAR_GROUP_MIN` | 3 | 同模式文件达到此数则标记相似组 |
+
+</details>
+
+<h2>更新日志</h2>
+<h3>v1.2.0</h3>
+<ul>
+<li><strong>16KB 字节帽</strong>：行数截断之外再加字节上限，单行压缩 JSON / minified JS 不再撑爆上下文</li>
+<li><strong>离群详列对称化</strong>：相似组离群成员判据统一（&gt;2× 或 &lt;½ 代表），新增 / 修改 / 改名三组一致，离群成员转为详列</li>
+<li><strong>冲突权威判定</strong>：改用 <code>ls-files --unmerged</code> 枚举冲突文件，修复 <code>diff HEAD</code> 把冲突伪装成普通修改的盲区</li>
+<li><strong>子目录调用</strong>：传仓库子目录自动定位仓库根，路径语义统一</li>
+<li><strong>跨文件提交建议</strong>：清单末尾新增“提交建议”节，按同一逻辑变更给出提交分组 + 合并 message</li>
+<li><strong>审批后代为提交</strong>：双要件（明确审批语义 + 点名目标）齐备后，经 <code>scripts/apply_commits.py --approve</code> 逐组 add + commit，暂存集核对、失败即停；push / tag / amend 永久禁止</li>
+<li><strong>改名紧凑 diff</strong>：改名同时带内容修改时输出 <code>rename from/to</code> + 改动行，不再整份重贴成新文件</li>
+<li><strong>采集加固</strong>：文本 diff 含 <code>Binary files</code> 字样不再误判为二进制；兼容 Git Bash 风格 <code>/d/...</code> 路径；不存在目录返回 <code>BAD_PATH</code> 而非 Traceback；路径按字面量匹配（<code>[ ]</code> 等不再当通配）</li>
+</ul>
+<h3>v1.1.0</h3>
+<ul>
+<li>相似文件聚合：同构批量文件（年份切割 JSON 等）识别为一条 message，代表详列、其余略</li>
+</ul>
+<h3>v1.0.0</h3>
+<ul>
+<li>首个版本：逐文件 Conventional Commits message + 功能级理由</li>
+</ul>
+<details open>
+<summary><b>Roadmap</b></summary>
+
+<br>
+
+- [x] 逐文件 Conventional Commits message + 功能级理由
+- [x] 按类型分组（新增 → 修改 → 删除 → 改名）+ 字母序
+- [x] 大 diff / untracked 大文件截断
+- [x] 二进制文件自动跳内容留文件名
+- [x] 只读安全约束（grep 可验证）
+- [x] 全新仓库支持（无 HEAD 时 fallback 到 `--cached`）
+- [x] 合并冲突检测与提醒
+- [x] 删除文件轻量处理（仅文件名 + 行数）
+- [x] Windows 编码兼容
+- [x] 相似文件聚合（同构批量文件识别为一条 message，v1.1.0）
+- [x] 指定子目录生成（自动定位仓库根，v1.2.0）
+- [x] 跨文件提交分组建议（v1.2.0）
+- [x] 审批后代为提交（双要件豁免，v1.2.0）
+- [ ] 支持输出 JSON 机器可读格式
+
+</details>
+
+<p><a id="promo"></a></p>
+<h2>推广提案</h2>
+<p>这套项目也做成了一份 <strong>13 页、浅色、可编辑的推广提案</strong>，讲清楚它为什么值得出现在你的提交工作流里：</p>
+<ul>
+<li><a href="assets/promo-deck.pdf">打开 PDF 阅读版</a></li>
+<li><a href="Promo_DSH/exports/Commit_Message_Assistant_Promo_DSH_v1.2.0.pptx">下载可编辑 PPTX</a></li>
+<li><a href="assets/cover.png">查看 1920×1080 封面</a></li>
+<li><a href="Promo_DSH/交付说明.md">查看制作与验收说明</a></li>
+</ul>
+<details open>
+<summary><b>展开查看 13 页全览</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="assets/promo-deck-preview.png" alt="Commit Message Assistant 推广提案 13 页总览" width="100%">
+</p>
+
+</details>
+
+<hr>
+<p align="center">
+  <b>如果它帮你少写了一次“update: 改了点东西”，欢迎给个 Star。</b><br>
+  <sub>也可以转给同样在意提交质量的同事。</sub>
+</p></article></body></html>

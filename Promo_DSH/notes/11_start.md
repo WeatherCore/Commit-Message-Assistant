@@ -1,0 +1,1 @@
+把它放进日常只有三步。安装时，把仓库地址发给你的 Agent，说“帮我安装这个 skill”；README 列举了 Claude Code、Codex、Cursor、OpenClaw、Gemini CLI 等支持 Skill 的运行时。之后在任何有未提交改动的 Git 仓库里说“帮我写提交信息”，或者直接调用 `/commit-message-assistant`。最后，默认复制 message 手动提交；只有明确审批并点名目标，才让它执行本地的 add 加 commit。

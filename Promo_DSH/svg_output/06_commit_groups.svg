@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F6F4ED" />
+  <g id="eyebrow" data-pptx-role="footer" data-pptx-bounds="64 43 263.38 20.4">
+    <text x="64" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.3" font-weight="normal" font-style="normal" fill="#141511">04</text>
+    <line x1="108" y1="56" x2="142" y2="56" fill="none" stroke="#141511" stroke-width="1.2" stroke-opacity="1" />
+    <text x="154" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="normal" font-style="normal" fill="#141511">GROUP BY INTENT</text>
+  </g>
+  <g id="group-heading" data-pptx-bounds="62 94 1103.63 130.68" font-style="normal" text-anchor="start">
+    <text x="62" y="139.9" font-size="54" font-weight="bold" fill="#141511">一条提交，<tspan x="62" dy="65.88" data-paragraph-soft-break="0" data-paragraph-line-break="1">一个完整的意思。</tspan></text>
+    <text x="786" y="131.85" font-size="21" font-weight="normal" fill="#565952">逐文件 message 之外，<tspan x="786" dy="35.28" data-paragraph-soft-break="0" data-paragraph-line-break="1">再给一层提交分组建议。</tspan><tspan x="786" dy="35.28" data-paragraph-soft-break="0" data-paragraph-line-break="1">同一逻辑变更归一组，独立的不硬凑。</tspan></text>
+  </g>
+  <g id="per-file-view" data-pptx-bounds="63.5 252 465 318.5">
+    <text x="64" y="267.3" font-size="18" text-anchor="start" letter-spacing="0.4" font-weight="bold" font-style="normal" fill="#2846E8">A / 逐文件视角</text>
+    <text x="64" y="295.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">3 个文件，各自有可粘贴的 message。</text>
+    <line x1="64" y1="306" x2="528" y2="306" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <rect x="64" y="328" width="8" height="8" fill="#2846E8" stroke="none" />
+    <text x="84" y="334.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2846E8">src/auth/email_login.py</text>
+    <text x="84" y="365.425" font-size="20.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">feat(auth): 新增邮箱登录校验</text>
+    <line x1="64" y1="394" x2="528" y2="394" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <rect x="64" y="416" width="8" height="8" fill="#2846E8" stroke="none" />
+    <text x="84" y="422.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2846E8">src/auth/login_service.py</text>
+    <text x="84" y="453.425" font-size="20.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">fix(auth): 细化登录失败错误码</text>
+    <line x1="64" y1="482" x2="528" y2="482" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <rect x="64" y="504" width="8" height="8" fill="#565952" stroke="none" />
+    <text x="84" y="510.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#565952">docs/README.md</text>
+    <text x="84" y="541.425" font-size="20.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">docs: 补充安装说明</text>
+    <line x1="64" y1="570" x2="528" y2="570" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g id="group-seam" data-pptx-bounds="553 251.5 22 351">
+    <line x1="564" y1="252" x2="564" y2="602" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <rect x="553" y="368" width="22" height="34" fill="#F6F4ED" stroke="none" />
+    <text x="564" y="390.4" font-size="24" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2846E8">→</text>
+  </g>
+  <g id="suggestion-view" data-pptx-bounds="604 252 612.5 357.99">
+    <text x="604" y="267.3" font-size="18" text-anchor="start" letter-spacing="0.4" font-weight="bold" font-style="normal" fill="#A92F17">B / 建议提交 1 组</text>
+    <text x="604" y="325" font-size="60" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#A92F17">01</text>
+    <text x="710" y="289.3" font-size="18" text-anchor="start" letter-spacing="0.3" font-weight="bold" font-style="normal" fill="#A92F17">同一逻辑变更</text>
+    <text x="710" y="320.8" font-size="28" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">新增邮箱登录</text>
+    <text x="710" y="351.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2846E8">email_login.py + login_service.py</text>
+    <rect x="710" y="372" width="506" height="116" fill="#E8ECF7" stroke="none" />
+    <rect x="710" y="372" width="5" height="116" fill="#2846E8" stroke="none" />
+    <text x="730" y="399.3" font-size="18" text-anchor="start" letter-spacing="0.2" font-weight="bold" font-style="normal" fill="#2846E8">可合并为一次提交（示例）</text>
+    <text x="730" y="427.575" font-size="19.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511" data-pptx-reflow-width="468">feat(auth): 新增邮箱登录后端校验，<tspan x="730" dy="30.42" data-paragraph-join-space="0">login_service 接入邮箱通道</tspan></text>
+    <line x1="710" y1="512" x2="1216" y2="512" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <text x="710" y="544.3" font-size="18" text-anchor="start" letter-spacing="0.2" font-weight="bold" font-style="normal" fill="#A92F17">不进建议：不做第 2 组硬凑</text>
+    <text x="710" y="571.575" font-size="19.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2D28">docs/README.md 与其他改动无逻辑关联，<tspan x="710" dy="31.59" data-paragraph-soft-break="0" data-paragraph-line-break="1">保持独立提交；单文件不凑数。</tspan></text>
+  </g>
+  <g id="group-note" data-pptx-bounds="64 626 864.37 21.6">
+    <text x="64" y="641.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">示例据 examples/sample-output.md 场景 5 整理。提交建议只是参考视图，最终怎么切由你决定。</text>
+  </g>
+  <g id="folio" data-pptx-role="footer" data-pptx-bounds="63.5 675.5 1153 30.5">
+    <line x1="64" y1="676" x2="1216" y2="676" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <text x="64" y="700.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.7" font-weight="normal" font-style="normal" fill="#565952">COMMIT MESSAGE ASSISTANT / A READ-ONLY COMMIT RITUAL</text>
+    <text x="1216" y="700.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#141511">06 / 13</text>
+  </g>
+</svg>

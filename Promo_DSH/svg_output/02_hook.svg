@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F0522D" />
+  <g id="eyebrow-orange" data-pptx-role="footer" data-pptx-bounds="64 43 1152 20.4">
+    <text x="64" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.3" font-weight="normal" font-style="normal" fill="#141511">00</text>
+    <line x1="108" y1="56" x2="142" y2="56" fill="none" stroke="#141511" stroke-width="1.2" stroke-opacity="1" />
+    <text x="154" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="normal" font-style="normal" fill="#141511">THE LAST MILE</text>
+    <text x="1216" y="57.45" font-size="17" font-family="Consolas" text-anchor="end" letter-spacing="0.5" font-weight="normal" font-style="normal" fill="#141511">23:47 / STILL UNCOMMITTED</text>
+  </g>
+  <g id="tension-title" data-pptx-bounds="62 142 521.52 294.4" fill="#141511" font-size="82" font-weight="bold" font-style="normal" text-anchor="start">
+    <text x="62" y="211.7">代码写完了，</text>
+    <text x="62" y="309.7">最难的一行</text>
+    <text x="62" y="407.7">才刚开始。</text>
+  </g>
+  <g id="tension-copy" data-pptx-bounds="64 487 491.76 150.2" fill="#141511">
+    <rect x="64" y="487" width="12" height="12" stroke="none" />
+    <text x="64" y="534.4" font-size="24" text-anchor="start" font-weight="normal" font-style="normal">改了什么、为什么改、哪些该一起提交——<tspan x="64" dy="38.88" data-paragraph-soft-break="0" data-paragraph-line-break="1">全压在这一条 commit message 里。</tspan></text>
+    <text x="64" y="631.6" font-size="16" font-family="Consolas" text-anchor="start" letter-spacing="1.9" font-weight="normal" font-style="normal">SOUND FAMILIAR?</text>
+  </g>
+  <g id="draft-window" data-pptx-bounds="734.17 169.13 489.66 355.65">
+    <g id="draft-tilt" transform="rotate(2.4 980 347)">
+      <rect x="742" y="180" width="474" height="334" fill="#F6F4ED" stroke="#141511" stroke-width="2" />
+      <line x1="742" y1="232" x2="1216" y2="232" fill="none" stroke="#141511" stroke-width="1.2" stroke-opacity="1" />
+      <text x="770" y="210.175" font-size="15.5" font-family="Consolas" text-anchor="start" letter-spacing="0.2" font-weight="normal" font-style="normal" fill="#141511">DRAFT / message.txt</text>
+      <text x="1188" y="209.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="1" font-weight="normal" font-style="normal" fill="#A92F17">UNSAVED</text>
+      <text x="770" y="266.45" font-size="17" text-anchor="start" letter-spacing="0.4" font-weight="normal" font-style="normal" fill="#565952">已经试过：</text>
+      <text x="770" y="304.7" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">× update: 改了点东西</text>
+      <text x="770" y="342.7" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">× fix: 修复问题</text>
+      <line x1="770" y1="372" x2="1188" y2="372" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-dasharray="4 4" stroke-opacity="1" />
+      <text x="770" y="403.45" font-size="17" text-anchor="start" letter-spacing="0.4" font-weight="bold" font-style="normal" fill="#2846E8">真正该写的：</text>
+      <text x="768" y="455.75" font-size="35" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2846E8">feat(auth):</text>
+      <text x="771" y="497.5" font-size="30" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">写什么？</text>
+      <rect x="904" y="476" width="11" height="32" fill="#F0522D" stroke="none" />
+    </g>
+  </g>
+  <g id="hook-folio" data-pptx-role="footer" data-pptx-bounds="63.5 675.5 1153 30.5">
+    <line x1="64" y1="676" x2="1216" y2="676" fill="none" stroke="#141511" stroke-width="1" stroke-opacity="0.45" />
+    <text x="64" y="700.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.55" font-weight="normal" font-style="normal" fill="#141511">THE PROBLEM IS NOT THE CODE. IT IS THE SENTENCE AFTER IT.</text>
+    <text x="1216" y="700.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#141511">02 / 13</text>
+  </g>
+</svg>

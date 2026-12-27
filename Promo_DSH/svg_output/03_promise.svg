@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F6F4ED" />
+  <g id="eyebrow" data-pptx-role="footer" data-pptx-bounds="64 43 216.85 20.4">
+    <text x="64" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.3" font-weight="normal" font-style="normal" fill="#141511">01</text>
+    <line x1="108" y1="56" x2="142" y2="56" fill="none" stroke="#141511" stroke-width="1.2" stroke-opacity="1" />
+    <text x="154" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="normal" font-style="normal" fill="#141511">THE PRODUCT</text>
+  </g>
+  <g id="product-claim" data-pptx-bounds="62 112 423.44 490.8">
+    <text x="62" y="160.45" font-size="57" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">把「该怎么写」<tspan x="62" dy="69.54" data-paragraph-soft-break="0" data-paragraph-line-break="1">摆好。</tspan></text>
+    <line x1="64" y1="296" x2="128" y2="296" fill="none" stroke="#2846E8" stroke-width="4" stroke-opacity="1" />
+    <text x="64" y="338.7" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2D28">每个改动文件，<tspan x="64" dy="37.84" data-paragraph-soft-break="0" data-paragraph-line-break="1">一条可粘贴的 message，</tspan><tspan x="64" dy="37.84" data-paragraph-soft-break="0" data-paragraph-line-break="1">外加一行只给你看的理由。</tspan></text>
+    <text x="64" y="486.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">默认只读。只有你明确审批并点名目标，<tspan x="64" dy="31.92" data-paragraph-soft-break="0" data-paragraph-line-break="1">它才会代你 add + commit。</tspan></text>
+    <text x="64" y="597.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="0.55" font-weight="normal" font-style="normal" fill="#2846E8">CONVENTIONAL COMMITS / 11 TYPES / 3 种规范</text>
+  </g>
+  <g id="specimen-sheet" data-pptx-bounds="505.4 107.4 711.2 523.2">
+    <rect x="506" y="108" width="710" height="522" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="1.2" />
+    <rect x="506" y="108" width="710" height="8" fill="#2846E8" stroke="none" />
+    <text x="538" y="152.45" font-size="17" text-anchor="start" letter-spacing="0.3" font-weight="bold" font-style="normal" fill="#2846E8">EXAMPLE OUTPUT / 逐文件清单</text>
+    <rect x="1034" y="136" width="154" height="30" fill="#2846E8" stroke="none" />
+    <text x="1111" y="157.375" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">可粘贴 message</text>
+    <line x1="538" y1="178" x2="1184" y2="178" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+    <text x="538" y="210.875" font-size="17.5" font-family="Consolas" text-anchor="start" letter-spacing="0.2" font-weight="normal" font-style="normal" fill="#565952">### src/auth/login_service.py</text>
+    <rect x="522" y="232" width="678" height="68" fill="#E8ECF7" stroke="none" />
+    <text x="540" y="277.625" font-size="31" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="540" dy="0"><tspan font-family="Consolas" font-weight="bold" fill="#2846E8">feat(auth): </tspan><tspan font-weight="bold" fill="#141511">细化登录失败错误码</tspan></tspan></text>
+    <text x="538" y="343.45" font-size="17" text-anchor="start" letter-spacing="0.3" font-weight="bold" font-style="normal" fill="#A92F17">理由 / 不进入 commit</text>
+    <text x="538" y="375.275" font-size="21.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#2B2D28" data-pptx-reflow-width="644">把登录失败的错误信息拆成「账号不存在 / 密码错 / 已锁定」<tspan x="538" dy="36.12" data-paragraph-join-space="0">三种，前端可据此做针对性提示。</tspan></text>
+    <line x1="538" y1="472" x2="1184" y2="472" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+    <text x="538" y="506.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="normal" font-style="normal" fill="#2846E8">PASTE</text>
+    <text x="538" y="536.575" font-size="19.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">复制 message 这一行</text>
+    <text x="538" y="567.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">贴进 git commit -m</text>
+    <line x1="840" y1="492" x2="840" y2="584" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+    <text x="870" y="506.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="0.7" font-weight="normal" font-style="normal" fill="#A92F17">KEEP FOR YOURSELF</text>
+    <text x="870" y="536.575" font-size="19.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">理由只帮你判断</text>
+    <text x="870" y="567.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">供复核与微调，不粘进 commit</text>
+    <rect x="1152" y="596" width="32" height="10" fill="#F0522D" stroke="none" />
+    <text x="1140" y="608.7" font-size="22" font-family="Consolas" text-anchor="end" font-weight="normal" font-style="normal" fill="#141511">→</text>
+  </g>
+  <g id="folio" data-pptx-role="footer" data-pptx-bounds="63.5 675.5 1153 30.5">
+    <line x1="64" y1="676" x2="1216" y2="676" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <text x="64" y="700.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.7" font-weight="normal" font-style="normal" fill="#565952">COMMIT MESSAGE ASSISTANT / A READ-ONLY COMMIT RITUAL</text>
+    <text x="1216" y="700.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#141511">03 / 13</text>
+  </g>
+</svg>

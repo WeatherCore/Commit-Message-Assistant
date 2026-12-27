@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F6F4ED" />
+  <g id="eyebrow" data-pptx-role="footer" data-pptx-bounds="64 43 286.65 20.4">
+    <text x="64" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.3" font-weight="normal" font-style="normal" fill="#141511">09</text>
+    <line x1="108" y1="56" x2="142" y2="56" fill="none" stroke="#141511" stroke-width="1.2" stroke-opacity="1" />
+    <text x="154" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="normal" font-style="normal" fill="#141511">THREE SMALL MOVES</text>
+  </g>
+  <g id="start-heading" data-pptx-bounds="62 94 973.12 130.68" font-style="normal" text-anchor="start">
+    <text x="62" y="139.9" font-size="54" font-weight="bold" fill="#141511">三句话，<tspan x="62" dy="65.88" data-paragraph-soft-break="0" data-paragraph-line-break="1">把它放进日常。</tspan></text>
+    <text x="786" y="131.85" font-size="21" font-weight="normal" fill="#565952">不用改工作流。<tspan x="786" dy="35.28" data-paragraph-soft-break="0" data-paragraph-line-break="1">下一次 git commit 前，</tspan><tspan x="786" dy="35.28" data-paragraph-soft-break="0" data-paragraph-line-break="1">多问它一句。</tspan></text>
+  </g>
+  <g id="start-guides" data-pptx-bounds="467.5 251.5 369 375" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1">
+    <line x1="468" y1="252" x2="468" y2="626" />
+    <line x1="836" y1="252" x2="836" y2="626" />
+  </g>
+  <g id="move-install" data-pptx-bounds="64 248 384 343.4">
+    <text x="64" y="263.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="0.8" font-weight="bold" font-style="normal" fill="#2846E8">01 / INSTALL</text>
+    <text x="64" y="304.95" font-size="27" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">“帮我安装这个 skill。”</text>
+    <text x="64" y="345.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">把仓库地址一起发给 Agent：</text>
+    <rect x="64" y="366" width="384" height="122" fill="#E8ECF7" stroke="none" />
+    <rect x="64" y="366" width="5" height="122" fill="#2846E8" stroke="none" />
+    <text x="86" y="394.875" font-size="17.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">帮我安装这个 skill：</text>
+    <text x="86" y="430.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2846E8">https://github.com/WeatherCore/<tspan x="86" dy="31.5" data-paragraph-soft-break="0" data-paragraph-line-break="1">Commit-Message-Assistant</tspan></text>
+    <text x="64" y="529.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">运行时（README 列举）：<tspan x="64" dy="27.9" data-paragraph-soft-break="0" data-paragraph-line-break="1">Claude Code / Codex / Cursor /</tspan><tspan x="64" dy="27.9" data-paragraph-soft-break="0" data-paragraph-line-break="1">OpenClaw / Gemini CLI 等。</tspan></text>
+  </g>
+  <g id="move-trigger" data-pptx-bounds="491.5 248 325 334.6">
+    <text x="492" y="263.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="0.8" font-weight="bold" font-style="normal" fill="#2846E8">02 / TRIGGER</text>
+    <text x="492" y="304.95" font-size="27" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">“帮我写提交信息。”</text>
+    <text x="492" y="345.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952" data-pptx-reflow-width="324">在任意有未提交改动的 Git 仓库里，<tspan x="492" dy="27.75" data-paragraph-join-space="0">直接说。</tspan></text>
+    <line x1="492" y1="382" x2="816" y2="382" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <text x="492" y="409.3" font-size="18" text-anchor="start" letter-spacing="0.3" font-weight="bold" font-style="normal" fill="#565952">等价说法都认</text>
+    <text x="492" y="441.85" font-size="21" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2846E8">commit message</text>
+    <text x="492" y="473.425" font-size="20.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#141511">这些改动怎么写提交<tspan x="492" dy="31.98" data-paragraph-soft-break="0" data-paragraph-line-break="1">帮我生成提交备注</tspan></text>
+    <text x="492" y="551.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">也可以直接调用</text>
+    <text x="492" y="576.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#A92F17">/commit-message-assistant</text>
+  </g>
+  <g id="move-decide" data-pptx-bounds="859.5 248 357 351">
+    <text x="860" y="263.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="0.8" font-weight="bold" font-style="normal" fill="#A92F17">03 / DECIDE</text>
+    <text x="860" y="304.95" font-size="27" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">“复制，或审批。”</text>
+    <text x="860" y="345.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952" data-pptx-reflow-width="350">默认拿到清单；提交与否，<tspan x="860" dy="27.75" data-paragraph-join-space="0">仍由你决定。</tspan></text>
+    <line x1="860" y1="382" x2="1216" y2="382" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <text x="860" y="411.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="0.2" font-weight="bold" font-style="normal" fill="#2846E8">DEFAULT / 默认</text>
+    <text x="860" y="444.7" font-size="22" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">复制 message</text>
+    <text x="860" y="474.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">手动 commit；理由只作参考。</text>
+    <line x1="860" y1="500" x2="1216" y2="500" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <text x="860" y="529.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="0.2" font-weight="bold" font-style="normal" fill="#A92F17">OPTIONAL / 可选</text>
+    <text x="860" y="562.7" font-size="22" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">明确审批 + 点名目标</text>
+    <text x="860" y="592.875" font-size="17.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">才经 apply_commits.py 本地提交。</text>
+  </g>
+  <g id="folio" data-pptx-role="footer" data-pptx-bounds="63.5 675.5 1153 30.5">
+    <line x1="64" y1="676" x2="1216" y2="676" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <text x="64" y="700.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.7" font-weight="normal" font-style="normal" fill="#565952">COMMIT MESSAGE ASSISTANT / A READ-ONLY COMMIT RITUAL</text>
+    <text x="1216" y="700.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#141511">11 / 13</text>
+  </g>
+</svg>

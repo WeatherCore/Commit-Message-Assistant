@@ -1,0 +1,1118 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "early",
+  "canonical_authoring": true,
+  "target": "D:\\1\\Commit-Message-Assistant\\Promo_DSH",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "a0bce50b9a5c00e09f13243716b8a02992c387d180e06e620771ff4c41998829",
+    "file_count": 13,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "212160ec96190be68330471709f48b9c34d77395f6c05e7e99f66b212da8e275"
+      },
+      {
+        "file": "02_hook.svg",
+        "sha256": "82a3a98a2df5cc75cf492c072f020009869270353f249507f2a6c592adcc48df"
+      },
+      {
+        "file": "03_promise.svg",
+        "sha256": "43739b8a7fcbf3c301370b635a0a19dc89b4fcc1380120ad1c17f2ba06142810"
+      },
+      {
+        "file": "04_workflow.svg",
+        "sha256": "bc9c4851fff06604fc7a5009f033f83c8c62b105a480097561fc751161d4f471"
+      },
+      {
+        "file": "05_similar_group.svg",
+        "sha256": "d126d0107dca8213cb5d712c766395e5a6e2742ab85d2e799e342ff44e1672ac"
+      },
+      {
+        "file": "06_commit_groups.svg",
+        "sha256": "31fc1fd4be4fa57b1d0b027d1cd538fbe6960e334f06d2b52c3e3e99303aca50"
+      },
+      {
+        "file": "07_boundaries.svg",
+        "sha256": "115d3f426b523ea6d13c37831f028c86083a6fbe935fc8c0fe049446c3a635b8"
+      },
+      {
+        "file": "08_safety.svg",
+        "sha256": "37640783d5234c1fe02b0ed49514535cc38aa24498ad7023ba216bcdbb4fb523"
+      },
+      {
+        "file": "09_interlude.svg",
+        "sha256": "5030d73bae2083845ca18f9906e1997b5f4b6ab7c894157dc31ccc263312b417"
+      },
+      {
+        "file": "10_conventions.svg",
+        "sha256": "e472bb278e26ee0272e6fcf8fe94913b66548e535f0ba333acda65ca3080d887"
+      },
+      {
+        "file": "11_start.svg",
+        "sha256": "f5739c19ecbe14b103f421cf8ea004d2fef2d198c4ca91fb85d5479911c7f782"
+      },
+      {
+        "file": "12_selftest.svg",
+        "sha256": "85231341f4da7fa5cecbc8ed6df80b0a281275ada9560e94ceab0c0556a66dbc"
+      },
+      {
+        "file": "13_closing.svg",
+        "sha256": "0d7be784f7ff5114086ac54ec8723608df26cea46fc50365295837935cc0be46"
+      }
+    ]
+  },
+  "summary": {
+    "total": 13,
+    "passed": 13,
+    "warnings": 0,
+    "errors": 0,
+    "file_errors": 0,
+    "file_warnings": 0,
+    "project_errors": 0,
+    "project_warnings": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 0,
+      "issues": []
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 13,
+    "totals": {
+      "text_elements": 297,
+      "image_placements": 0,
+      "shaped_clips": 0,
+      "nested_crops": 0,
+      "icons": 0,
+      "svg_geometry_elements": 139,
+      "preset_shapes": 0,
+      "expressive_preset_shapes": 0,
+      "page_frame_elements": 0,
+      "marker_uses": 3,
+      "inline_emphasis_runs": 26,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 0,
+      "shaped_clips": 0,
+      "icons": 0,
+      "presets": 0,
+      "expressive_presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 6,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "relationship_none_pages": null,
+    "relationship_unparsed_pages": null,
+    "geometry_elements": {
+      "circle": 1,
+      "ellipse": 0,
+      "line": 64,
+      "path": 1,
+      "polygon": 3,
+      "polyline": 0,
+      "rect": 70
+    },
+    "preset_names": {},
+    "expressive_preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_fit_modes": {
+      "meet": 0,
+      "slice": 0,
+      "none": 0
+    },
+    "image_page_max_frame_share_range": []
+  },
+  "typography": {
+    "total_visible_chars": 4554,
+    "p10_pt": 11.2,
+    "p50_pt": 13.5,
+    "p90_pt": 18.8,
+    "pct_below_11pt": 1.2,
+    "pct_below_12pt": 16.4,
+    "smallest_slides": [
+      {
+        "slide": "13_closing.svg",
+        "visible_chars": 209,
+        "p50_pt": 12.0,
+        "pct_below_11pt": 10.0
+      },
+      {
+        "slide": "02_hook.svg",
+        "visible_chars": 228,
+        "p50_pt": 12.8,
+        "pct_below_11pt": 0.0
+      },
+      {
+        "slide": "04_workflow.svg",
+        "visible_chars": 395,
+        "p50_pt": 12.8,
+        "pct_below_11pt": 0.0
+      }
+    ],
+    "densest_slides": [
+      {
+        "slide": "05_similar_group.svg",
+        "visible_chars": 519,
+        "p50_pt": 13.5
+      },
+      {
+        "slide": "11_start.svg",
+        "visible_chars": 492,
+        "p50_pt": 13.5
+      },
+      {
+        "slide": "06_commit_groups.svg",
+        "visible_chars": 470,
+        "p50_pt": 13.5
+      }
+    ],
+    "by_category": {
+      "footer_source": {
+        "pct_chars": 21.0,
+        "p50_pt": 11.2
+      },
+      "body": {
+        "pct_chars": 79.0,
+        "p50_pt": 13.9
+      }
+    }
+  },
+  "font_usage": [
+    {
+      "family": "Consolas",
+      "language": "zh-CN",
+      "slots": [
+        "latin",
+        "ea"
+      ],
+      "digits": true
+    },
+    {
+      "family": "Microsoft YaHei",
+      "language": "zh-CN",
+      "slots": [
+        "ea",
+        "latin"
+      ],
+      "digits": true
+    }
+  ],
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": [],
+    "visual_craft": []
+  },
+  "diagnostics": [],
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 8,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 13
+      },
+      "passed": true,
+      "source_sha256": "212160ec96190be68330471709f48b9c34d77395f6c05e7e99f66b212da8e275"
+    },
+    {
+      "file": "02_hook.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\02_hook.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "82a3a98a2df5cc75cf492c072f020009869270353f249507f2a6c592adcc48df"
+    },
+    {
+      "file": "03_promise.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\03_promise.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 6,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 8
+      },
+      "passed": true,
+      "source_sha256": "43739b8a7fcbf3c301370b635a0a19dc89b4fcc1380120ad1c17f2ba06142810"
+    },
+    {
+      "file": "04_workflow.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\04_workflow.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 30,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 8,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 10,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 1,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 30,
+        "tspan_elements": 23
+      },
+      "passed": true,
+      "source_sha256": "bc9c4851fff06604fc7a5009f033f83c8c62b105a480097561fc751161d4f471"
+    },
+    {
+      "file": "05_similar_group.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\05_similar_group.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 29,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 14,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 1,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 1
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 29,
+        "tspan_elements": 3
+      },
+      "passed": true,
+      "source_sha256": "d126d0107dca8213cb5d712c766395e5a6e2742ab85d2e799e342ff44e1672ac"
+    },
+    {
+      "file": "06_commit_groups.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\06_commit_groups.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 25,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 8,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 25,
+        "tspan_elements": 5
+      },
+      "passed": true,
+      "source_sha256": "31fc1fd4be4fa57b1d0b027d1cd538fbe6960e334f06d2b52c3e3e99303aca50"
+    },
+    {
+      "file": "07_boundaries.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\07_boundaries.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 19,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 19,
+        "tspan_elements": 11
+      },
+      "passed": true,
+      "source_sha256": "115d3f426b523ea6d13c37831f028c86083a6fbe935fc8c0fe049446c3a635b8"
+    },
+    {
+      "file": "08_safety.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\08_safety.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 28,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 3,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 7,
+              "polyline": 0,
+              "polygon": 1,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 2
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 28,
+        "tspan_elements": 8,
+        "overlapping_root_bounds": [
+          "<g id=\"approval-keys\"> data-pptx-bounds overlaps <g id=\"guarded-script\"> data-pptx-bounds by 1.2px x 195.4px",
+          "<g id=\"guarded-script\"> data-pptx-bounds overlaps <g id=\"safety-outcomes\"> data-pptx-bounds by 320.0px x 1.2px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "37640783d5234c1fe02b0ed49514535cc38aa24498ad7023ba216bcdbb4fb523"
+    },
+    {
+      "file": "09_interlude.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\09_interlude.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 6,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 6,
+        "tspan_elements": 2
+      },
+      "passed": true,
+      "source_sha256": "5030d73bae2083845ca18f9906e1997b5f4b6ab7c894157dc31ccc263312b417"
+    },
+    {
+      "file": "10_conventions.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\10_conventions.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 39,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 7,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 39,
+        "tspan_elements": 4
+      },
+      "passed": true,
+      "source_sha256": "e472bb278e26ee0272e6fcf8fe94913b66548e535f0ba333acda65ca3080d887"
+    },
+    {
+      "file": "11_start.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\11_start.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 29,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 7,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 29,
+        "tspan_elements": 9,
+        "overlapping_root_bounds": [
+          "<g id=\"start-guides\"> data-pptx-bounds overlaps <g id=\"move-trigger\"> data-pptx-bounds by 325.0px x 331.1px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "f5739c19ecbe14b103f421cf8ea004d2fef2d198c4ca91fb85d5479911c7f782"
+    },
+    {
+      "file": "12_selftest.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\12_selftest.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 26,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 8,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 26,
+        "tspan_elements": 4,
+        "overlapping_root_bounds": [
+          "<g id=\"evidence-heading\"> data-pptx-bounds overlaps <g id=\"assertion-ledger\"> data-pptx-bounds by 564.5px x 2.7px"
+        ]
+      },
+      "passed": true,
+      "source_sha256": "85231341f4da7fa5cecbc8ed6df80b0a281275ada9560e94ceab0c0556a66dbc"
+    },
+    {
+      "file": "13_closing.svg",
+      "path": "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\svg_output\\13_closing.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 11,
+          "images": {
+            "placements": 0,
+            "shaped_clips": 0,
+            "nested_crops": 0,
+            "fit_modes": {
+              "meet": 0,
+              "slice": 0,
+              "none": 0
+            },
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 3,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas",
+          "Microsoft YaHei"
+        ],
+        "text_elements": 11,
+        "tspan_elements": 5,
+        "hyperlinks": 1
+      },
+      "passed": true,
+      "source_sha256": "0d7be784f7ff5114086ac54ec8723608df26cea46fc50365295837935cc0be46"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+默认遵循 Conventional Commits：type 用英文小写，subject 写中文短句，scope 只有在能从目录结构可靠推断时才出现。它内置了从 feat、fix、docs 到 chore、revert 的十一种常用类型。默认不写 body，多条改动收进 subject，细节留在独立的理由行里。如果团队习惯不同，也只要一句话：说“用英文”，type 和 subject 都换成英文；说“自由格式”，就不加前缀，直接写中文描述。

@@ -1,0 +1,309 @@
+
+=== 2026-12-27T05:47:56.835Z NOTE id=ec37ef684af4 ===
+Project initialized: profile=quick; path=D:\1\Commit-Message-Assistant\projects\Promo_DSH_20261227
+
+=== 2026-12-27T05:48:16.716Z PYTHON run=f826b4c0b6c3 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/project_manager.py", "import-sources", "Promo_DSH", "README.md", "Description.md", "commit-message-assistant/SKILL.md", "commit-message-assistant/examples/sample-output.md", "commit-message-assistant/references/commit-conventions.md", "commit-message-assistant/references/message-style-guide.md"]
+stdout:
+  [OK] Imported sources into: Promo_DSH
+=== 2026-12-27T05:48:17.756Z END run=f826b4c0b6c3 elapsed_ms=1031 output_lines=15 retained=1 omitted=14 ===
+
+=== 2026-12-27T05:52:14.524Z PYTHON run=2d8711826842 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T05:52:16.676Z END run=2d8711826842 elapsed_ms=2157 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T05:53:13.569Z PYTHON run=d4d050daae6c ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T05:53:15.521Z END run=d4d050daae6c elapsed_ms=1952 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T05:54:22.734Z PYTHON run=4e428ffef27f ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T05:54:24.624Z END run=4e428ffef27f elapsed_ms=1890 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T05:55:51.261Z PYTHON run=b2a5fd573742 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T05:55:53.712Z END run=b2a5fd573742 elapsed_ms=2453 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T05:56:12.039Z PYTHON run=c5392e4f0b8f ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T05:56:14.391Z END run=c5392e4f0b8f elapsed_ms=2358 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T05:57:43.504Z PYTHON run=21a337df9094 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T05:57:45.744Z END run=21a337df9094 elapsed_ms=2234 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T05:58:04.289Z PYTHON run=2d4a447b1fe5 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T05:58:06.762Z END run=2d4a447b1fe5 elapsed_ms=2483 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:00:31.665Z PYTHON run=7eb76c4878e6 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T06:00:34.243Z END run=7eb76c4878e6 elapsed_ms=2578 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:01:07.056Z PYTHON run=d42720531109 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T06:01:09.718Z END run=d42720531109 elapsed_ms=2671 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:01:38.634Z PYTHON run=94018e58ea0d ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/animation_config.py", "list-groups", "D:/1/Commit-Message-Assistant/Promo_DSH", "--json"]
+stderr:
+  usage: animation_config.py [-h] {scaffold,list-groups,validate} ...
+  animation_config.py: error: unrecognized arguments: --json
+=== 2026-12-27T06:01:38.807Z END run=94018e58ea0d elapsed_ms=172 output_lines=2 retained=2 omitted=0 ===
+
+=== 2026-12-27T06:01:47.718Z PYTHON run=49f3610469b9 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/animation_config.py", "list-groups", "D:/1/Commit-Message-Assistant/Promo_DSH"]
+=== 2026-12-27T06:01:48.728Z END run=49f3610469b9 elapsed_ms=1000 output_lines=13 retained=0 omitted=13 ===
+
+=== 2026-12-27T06:02:43.498Z PYTHON run=75ae1c06bf00 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/animation_config.py", "validate", "D:/1/Commit-Message-Assistant/Promo_DSH"]
+=== 2026-12-27T06:02:44.740Z END run=75ae1c06bf00 elapsed_ms=1234 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:02:52.369Z PYTHON run=447c78347d97 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/project_manager.py", "quick-verify", "D:/1/Commit-Message-Assistant/Promo_DSH", "--with-notes", "--with-animations", "--json"]
+
+=== 2026-12-27T06:02:53.367Z PYTHON run=543daa86ee25 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\svg_quality_checker.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "final", "--receipt", "json"]
+=== 2026-12-27T06:02:55.623Z END run=543daa86ee25 elapsed_ms=2265 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:02:56.126Z PYTHON run=6564daa92652 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\total_md_split.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-27T06:02:56.143Z END run=6564daa92652 elapsed_ms=14 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-27T06:02:56.370Z PYTHON run=62e1c52c3dda ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\animation_config.py", "validate", "D:\\1\\Commit-Message-Assistant\\Promo_DSH"]
+=== 2026-12-27T06:02:57.244Z END run=62e1c52c3dda elapsed_ms=875 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:02:57.491Z PYTHON run=cf920138737a ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\svg_to_pptx.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH", "--quick-generate", "--draft", "--with-notes"]
+stdout:
+  [Done] Saved: D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=13 warning_categories=2
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=13
+    [POSTFLIGHT][WARNING] unsafe_exported_font_faces=1
+    [PPTX] D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.pptx
+    [REPORT] D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.report.json
+=== 2026-12-27T06:03:00.376Z END run=cf920138737a elapsed_ms=2890 output_lines=65 retained=6 omitted=59 ===
+
+=== 2026-12-27T06:03:00.757Z PYTHON run=c388fb8eae72 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\pptx_delivery_check.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\validation\\preview\\draft.pptx", "--receipt-out", "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\validation\\preview\\delivery_receipt.json", "--json"]
+=== 2026-12-27T06:03:01.499Z END run=c388fb8eae72 elapsed_ms=750 output_lines=1 retained=0 omitted=1 ===
+=== 2026-12-27T06:03:01.522Z END run=447c78347d97 elapsed_ms=9155 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:05:26.130Z PYTHON run=59fa570b7b04 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/project_manager.py", "quick-verify", "D:/1/Commit-Message-Assistant/Promo_DSH", "--with-notes", "--with-animations", "--json"]
+
+=== 2026-12-27T06:05:27.130Z PYTHON run=ae37d6dd5067 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\svg_quality_checker.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "final", "--receipt", "json"]
+=== 2026-12-27T06:05:29.419Z END run=ae37d6dd5067 elapsed_ms=2297 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:05:29.856Z PYTHON run=1ca164e0b2ee ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\total_md_split.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-27T06:05:29.869Z END run=1ca164e0b2ee elapsed_ms=0 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-27T06:05:30.088Z PYTHON run=33f41d58c489 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\animation_config.py", "validate", "D:\\1\\Commit-Message-Assistant\\Promo_DSH"]
+=== 2026-12-27T06:05:31.243Z END run=33f41d58c489 elapsed_ms=1156 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:05:31.639Z PYTHON run=9e3b42391183 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\svg_to_pptx.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH", "--quick-generate", "--draft", "--with-notes"]
+stdout:
+  [Done] Saved: D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=13 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=13
+    [PPTX] D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.pptx
+    [REPORT] D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.report.json
+=== 2026-12-27T06:05:34.402Z END run=9e3b42391183 elapsed_ms=2750 output_lines=64 retained=5 omitted=59 ===
+
+=== 2026-12-27T06:05:34.732Z PYTHON run=bd792450e2d1 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\pptx_delivery_check.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\validation\\preview\\draft.pptx", "--receipt-out", "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\validation\\preview\\delivery_receipt.json", "--json"]
+=== 2026-12-27T06:05:35.458Z END run=bd792450e2d1 elapsed_ms=718 output_lines=1 retained=0 omitted=1 ===
+=== 2026-12-27T06:05:35.490Z END run=59fa570b7b04 elapsed_ms=9359 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:23:41.131Z PYTHON run=9d86a8efebaf ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T06:23:43.444Z END run=9d86a8efebaf elapsed_ms=2312 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:23:52.341Z PYTHON run=85df17ce07e2 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/project_manager.py", "quick-verify", "D:/1/Commit-Message-Assistant/Promo_DSH", "--with-notes", "--with-animations", "--json"]
+
+=== 2026-12-27T06:23:53.392Z PYTHON run=0009f0332757 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\svg_quality_checker.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "final", "--receipt", "json"]
+=== 2026-12-27T06:23:55.624Z END run=0009f0332757 elapsed_ms=2235 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:23:56.058Z PYTHON run=b5dbc12289b7 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\total_md_split.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-27T06:23:56.075Z END run=b5dbc12289b7 elapsed_ms=31 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-27T06:23:56.311Z PYTHON run=f74baab890c6 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\animation_config.py", "validate", "D:\\1\\Commit-Message-Assistant\\Promo_DSH"]
+=== 2026-12-27T06:23:57.180Z END run=f74baab890c6 elapsed_ms=860 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:23:57.412Z PYTHON run=00f8d5ade914 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\svg_to_pptx.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH", "--quick-generate", "--draft", "--with-notes"]
+stdout:
+  [Done] Saved: D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.pptx
+    [REPORT] D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.report.json
+=== 2026-12-27T06:24:00.262Z END run=00f8d5ade914 elapsed_ms=2858 output_lines=63 retained=4 omitted=59 ===
+
+=== 2026-12-27T06:24:00.583Z PYTHON run=0c1409349561 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\pptx_delivery_check.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\validation\\preview\\draft.pptx", "--receipt-out", "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\validation\\preview\\delivery_receipt.json", "--json"]
+=== 2026-12-27T06:24:01.336Z END run=0c1409349561 elapsed_ms=750 output_lines=1 retained=0 omitted=1 ===
+=== 2026-12-27T06:24:01.362Z END run=85df17ce07e2 elapsed_ms=9016 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:25:35.743Z PYTHON run=edc0c44b0c04 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T06:25:38.019Z END run=edc0c44b0c04 elapsed_ms=2280 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:26:18.857Z PYTHON run=b01a7a52be2f ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/project_manager.py", "quick-verify", "D:/1/Commit-Message-Assistant/Promo_DSH", "--with-notes", "--with-animations", "--json"]
+
+=== 2026-12-27T06:26:19.942Z PYTHON run=3c80d02726d3 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\svg_quality_checker.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "final", "--receipt", "json"]
+=== 2026-12-27T06:26:22.218Z END run=3c80d02726d3 elapsed_ms=2281 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:26:22.655Z PYTHON run=887a59353623 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\total_md_split.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-27T06:26:22.675Z END run=887a59353623 elapsed_ms=16 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-27T06:26:22.945Z PYTHON run=e962dc769c86 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\animation_config.py", "validate", "D:\\1\\Commit-Message-Assistant\\Promo_DSH"]
+=== 2026-12-27T06:26:23.839Z END run=e962dc769c86 elapsed_ms=891 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:26:24.070Z PYTHON run=c187c4725134 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\svg_to_pptx.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH", "--quick-generate", "--draft", "--with-notes"]
+stdout:
+  [Done] Saved: D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.pptx
+    [REPORT] D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.report.json
+=== 2026-12-27T06:26:27.195Z END run=c187c4725134 elapsed_ms=3125 output_lines=63 retained=4 omitted=59 ===
+
+=== 2026-12-27T06:26:27.618Z PYTHON run=0e3735e79d5d ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\pptx_delivery_check.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\validation\\preview\\draft.pptx", "--receipt-out", "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\validation\\preview\\delivery_receipt.json", "--json"]
+=== 2026-12-27T06:26:28.511Z END run=0e3735e79d5d elapsed_ms=890 output_lines=1 retained=0 omitted=1 ===
+=== 2026-12-27T06:26:28.537Z END run=b01a7a52be2f elapsed_ms=9671 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:26:55.469Z PYTHON run=24e9d07eee65 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_to_pptx.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--publish-draft"]
+stdout:
+  [PPTX] D:\1\Commit-Message-Assistant\Promo_DSH\exports\Promo_DSH_20261227_142657.pptx
+  [REPORT] D:\1\Commit-Message-Assistant\Promo_DSH\validation\Promo_DSH_20261227_142657.report.json
+=== 2026-12-27T06:26:57.286Z END run=24e9d07eee65 elapsed_ms=1812 output_lines=2 retained=2 omitted=0 ===
+
+=== 2026-12-27T06:33:32.840Z PYTHON run=2d48a924746c ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_quality_checker.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "early", "--receipt", "json"]
+=== 2026-12-27T06:33:35.902Z END run=2d48a924746c elapsed_ms=3046 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:34:34.930Z PYTHON run=8bf806dee3ce ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/project_manager.py", "quick-verify", "D:/1/Commit-Message-Assistant/Promo_DSH", "--with-notes", "--with-animations", "--json"]
+
+=== 2026-12-27T06:34:36.259Z PYTHON run=ac3b12120367 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\svg_quality_checker.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH", "--quick-generate", "--canonical-authoring", "--stage", "final", "--receipt", "json"]
+=== 2026-12-27T06:34:39.012Z END run=ac3b12120367 elapsed_ms=2764 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:34:39.419Z PYTHON run=1ec5c2ca6542 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\total_md_split.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-27T06:34:39.439Z END run=1ec5c2ca6542 elapsed_ms=14 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-27T06:34:39.738Z PYTHON run=e8b66381c525 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\animation_config.py", "validate", "D:\\1\\Commit-Message-Assistant\\Promo_DSH"]
+=== 2026-12-27T06:34:40.857Z END run=e8b66381c525 elapsed_ms=1125 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:34:41.165Z PYTHON run=dc60d3d09c85 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\svg_to_pptx.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH", "--quick-generate", "--draft", "--with-notes"]
+stdout:
+  [Done] Saved: D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.pptx
+    [REPORT] D:\1\Commit-Message-Assistant\Promo_DSH\validation\preview\draft.report.json
+=== 2026-12-27T06:34:45.266Z END run=dc60d3d09c85 elapsed_ms=4108 output_lines=63 retained=4 omitted=59 ===
+
+=== 2026-12-27T06:34:45.733Z PYTHON run=1b5116e9f1c5 ===
+cwd: C:\Users\lenovo\.dsh
+argv: ["D:\\python3.12.7\\python.exe", "C:\\Users\\lenovo\\.dsh\\skills\\PPT-master\\scripts\\pptx_delivery_check.py", "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\validation\\preview\\draft.pptx", "--receipt-out", "D:\\1\\Commit-Message-Assistant\\Promo_DSH\\validation\\preview\\delivery_receipt.json", "--json"]
+=== 2026-12-27T06:34:46.630Z END run=1b5116e9f1c5 elapsed_ms=890 output_lines=1 retained=0 omitted=1 ===
+=== 2026-12-27T06:34:46.658Z END run=8bf806dee3ce elapsed_ms=11733 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-27T06:35:42.920Z PYTHON run=7e578eb7c930 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/svg_to_pptx.py", "D:/1/Commit-Message-Assistant/Promo_DSH", "--publish-draft"]
+stdout:
+  [PPTX] D:\1\Commit-Message-Assistant\Promo_DSH\exports\Promo_DSH_20261227_143544.pptx
+  [REPORT] D:\1\Commit-Message-Assistant\Promo_DSH\validation\Promo_DSH_20261227_143544.report.json
+=== 2026-12-27T06:35:44.705Z END run=7e578eb7c930 elapsed_ms=1781 output_lines=2 retained=2 omitted=0 ===
+
+=== 2026-12-27T06:53:12.842Z PYTHON run=1989b9c58b49 ===
+cwd: D:\1\Commit-Message-Assistant
+argv: ["D:\\python3.12.7\\python.exe", "C:/Users/lenovo/.dsh/skills/PPT-master/scripts/mermaid_to_svg.py", "render", "--input", "D:/1/Commit-Message-Assistant/Promo_DSH/validation/README_architecture.mmd", "--check-only"]
+stderr:
+  {"ok": false, "error": "line 47: unsupported edge or statement at '-. \"明确审批 + 点名目标\" .-> GATE'"}
+=== 2026-12-27T06:53:13.774Z END run=1989b9c58b49 elapsed_ms=921 output_lines=1 retained=1 omitted=0 ===

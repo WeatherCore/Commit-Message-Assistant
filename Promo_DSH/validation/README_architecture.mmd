@@ -1,0 +1,51 @@
+flowchart TB
+    subgraph TRIGGER["🗣️ 触发层"]
+        U["用户：帮我写提交信息"]
+    end
+
+    subgraph COLLECT["🧱 只读采集层 · collect_changes.py"]
+        R0["git rev-parse --show-toplevel<br/>自动定位仓库根"]
+        R1{"是 Git 仓库？"}
+        R2["git diff -M HEAD --name-status -z"]
+        R3["无 HEAD：git diff -M --cached --name-status -z"]
+        R4["git ls-files --others --exclude-standard -z"]
+        R5["行数截断 + 16KB 字节帽<br/>跳过二进制 · ls-files --unmerged 判冲突<br/>相似组：数字归一化 ≥3 + 离群详列"]
+        R0 --> R1
+        R1 -- 否 --> STOP["NOT_A_REPO / BAD_PATH"]
+        R1 -- 是 --> R2
+        R2 -- 无 HEAD --> R3
+        R2 --> R4
+        R3 --> R4
+        R4 --> R5
+    end
+
+    subgraph AGENT["🤖 生成层 · Agent 读规范"]
+        S1["SKILL.md<br/>工作流与硬约束"]
+        S2["commit-conventions.md<br/>type / scope 规则"]
+        S3["message-style-guide.md<br/>措辞 / 聚合 / 理由 / 提交建议"]
+        GEN["逐文件 message + 功能级理由<br/>相似组聚合 + 跨文件提交建议"]
+        S1 --> GEN
+        S2 --> GEN
+        S3 --> GEN
+    end
+
+    subgraph OUTPUT["📋 文件输出"]
+        LIST["可粘贴清单"]
+        MANUAL["用户手动 git commit"]
+    end
+
+    subgraph GUARD["🛡️ 可选审批层 · apply_commits.py"]
+        GATE{"双要件齐备？<br/>审批语义 + 点名目标"}
+        SCRIPT["显式路径 add<br/>暂存集 == 授权集<br/>逐组 commit · 失败即停"]
+        PUSH["git push / tag / amend<br/>永远手动"]
+    end
+
+    U --> R0
+    R5 --> S1
+    GEN --> LIST
+    LIST --> MANUAL
+    LIST -. "明确审批 + 点名目标" .-> GATE
+    GATE -- 是 --> SCRIPT
+    GATE -- 否 --> LIST
+    SCRIPT -.-> PUSH
+    MANUAL -.-> PUSH

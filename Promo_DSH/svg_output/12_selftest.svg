@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  <g id="eyebrow" data-pptx-role="footer" data-pptx-bounds="64 43 181.95 20.4">
+    <text x="64" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.3" font-weight="normal" font-style="normal" fill="#141511">10</text>
+    <line x1="108" y1="56" x2="142" y2="56" fill="none" stroke="#141511" stroke-width="1.2" stroke-opacity="1" />
+    <text x="154" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="normal" font-style="normal" fill="#141511">EVIDENCE</text>
+  </g>
+  <g id="evidence-heading" data-pptx-bounds="62 94 1125.96 130.68" font-style="normal" text-anchor="start">
+    <text x="62" y="139.9" font-size="54" font-weight="bold" fill="#141511">把承诺，<tspan x="62" dy="65.88" data-paragraph-soft-break="0" data-paragraph-line-break="1">写进自检里。</tspan></text>
+    <text x="786" y="131.85" font-size="21" font-weight="normal" fill="#565952">不是只靠一句「请放心」。<tspan x="786" dy="35.28" data-paragraph-soft-break="0" data-paragraph-line-break="1">采集、聚合、边界、只读性、提交安全，</tspan><tspan x="786" dy="35.28" data-paragraph-soft-break="0" data-paragraph-line-break="1">都被转成可复跑的断言。</tspan></text>
+  </g>
+  <g id="coverage-numbers" data-pptx-bounds="58 266 407.96 371.6">
+    <text x="64" y="281.3" font-size="18" font-family="Consolas" text-anchor="start" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#2846E8">SELFTEST / COVERAGE</text>
+    <text x="58" y="406.2" font-size="132" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2846E8">09</text>
+    <text x="64" y="482.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">类场景</text>
+    <line x1="278" y1="310" x2="278" y2="466" fill="none" stroke="#D3D1C7" stroke-width="1.2" stroke-opacity="1" />
+    <text x="304" y="406.2" font-size="132" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">45</text>
+    <text x="310" y="482.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">项断言</text>
+    <text x="64" y="543.85" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2D28">从改动类型到审批失败路径，<tspan x="64" dy="34.86" data-paragraph-soft-break="0" data-paragraph-line-break="1">把「不会乱动仓库」写成可核对的检查。</tspan></text>
+    <text x="64" y="631.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">自检：tests/selftest.sh · 需 bash / Git Bash</text>
+  </g>
+  <g id="assertion-ledger" data-pptx-bounds="623.45 222 593.1 388.55">
+    <text x="624" y="237.3" font-size="18" text-anchor="start" letter-spacing="0.4" font-weight="bold" font-style="normal" fill="#2846E8">ASSERTION LEDGER / 覆盖范围</text>
+    <line x1="624" y1="258" x2="1216" y2="258" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+    <text x="624" y="286.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2846E8">01</text>
+    <text x="676" y="285.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">改动类型，五种都进用例</text>
+    <text x="676" y="318.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2D28">新增 / 修改 / 删除 / 改名 / 合并冲突，逐项断言。</text>
+    <line x1="624" y1="346" x2="1216" y2="346" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+    <text x="624" y="374.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2846E8">02</text>
+    <text x="676" y="373.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">聚合要准，也要敢于不聚合</text>
+    <text x="676" y="406.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2D28">该聚合的聚合；不该聚合的不聚合；离群成员转详列。</text>
+    <line x1="624" y1="434" x2="1216" y2="434" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+    <text x="624" y="462.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2846E8">03</text>
+    <text x="676" y="461.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">只读性，用前后状态说话</text>
+    <text x="676" y="494.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2D28">运行前后 git status 一致，采集不写仓库。</text>
+    <line x1="624" y1="522" x2="1216" y2="522" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+    <text x="624" y="550.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2846E8">04</text>
+    <text x="676" y="549.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">提交安全，失败路径也要测</text>
+    <text x="676" y="582.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2D28">无审批或未点名即拒绝；未授权暂存、hook 失败即停。</text>
+    <line x1="624" y1="610" x2="1216" y2="610" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+  </g>
+  <g id="folio" data-pptx-role="footer" data-pptx-bounds="63.5 675.5 1153 30.5">
+    <line x1="64" y1="676" x2="1216" y2="676" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <text x="64" y="700.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.7" font-weight="normal" font-style="normal" fill="#565952">COMMIT MESSAGE ASSISTANT / A READ-ONLY COMMIT RITUAL</text>
+    <text x="1216" y="700.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#141511">12 / 13</text>
+  </g>
+</svg>

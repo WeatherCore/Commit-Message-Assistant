@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="section" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#DDEB5B" />
+  <g id="interlude-kicker" data-pptx-role="footer" data-pptx-bounds="96 51 1088 73">
+    <text x="96" y="65.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.2" font-weight="normal" font-style="normal" fill="#141511">INTERLUDE / 07</text>
+    <text x="1184" y="65.45" font-size="17" font-family="Consolas" text-anchor="end" letter-spacing="1.2" font-weight="normal" font-style="normal" fill="#141511">A NOTE ON CRAFT</text>
+    <rect x="96" y="118" width="70" height="6" fill="#2846E8" stroke="none" />
+  </g>
+  <g id="interlude-quote" data-pptx-bounds="92 146 726.09 291.84">
+    <text x="92" y="210.6" font-size="76" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">一条好 message，<tspan x="92" dy="100.32" data-paragraph-soft-break="0" data-paragraph-line-break="1">应该让未来的你，</tspan><tspan x="92" dy="100.32" data-paragraph-soft-break="0" data-paragraph-line-break="1">少读一遍 diff。</tspan></text>
+  </g>
+  <g id="interlude-signoff" data-pptx-bounds="95.5 565.5 1089 132.5">
+    <line x1="96" y1="566" x2="1184" y2="566" fill="none" stroke="#141511" stroke-width="1" stroke-opacity="0.42" />
+    <text x="96" y="605.55" font-size="23" text-anchor="start" font-weight="bold" font-style="normal" fill="#141511">写给每一个认真对待提交的人。</text>
+    <text x="1184" y="603.45" font-size="17" font-family="Consolas" text-anchor="end" letter-spacing="1.1" font-weight="normal" font-style="normal" fill="#141511">LESS NOISE. MORE INTENT.</text>
+    <text x="1184" y="692.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#141511">09 / 13</text>
+  </g>
+</svg>

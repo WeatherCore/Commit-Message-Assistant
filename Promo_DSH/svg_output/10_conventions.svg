@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei">
+  <rect width="1280" height="720" fill="#F6F4ED" />
+  <g id="eyebrow" data-pptx-role="footer" data-pptx-bounds="64 43 275.01 20.4">
+    <text x="64" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1.3" font-weight="normal" font-style="normal" fill="#141511">08</text>
+    <line x1="108" y1="56" x2="142" y2="56" fill="none" stroke="#141511" stroke-width="1.2" stroke-opacity="1" />
+    <text x="154" y="57.45" font-size="17" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="normal" font-style="normal" fill="#141511">SPEAK YOUR STYLE</text>
+  </g>
+  <g id="convention-heading" data-pptx-bounds="62 92 1097.98 128.26" font-style="normal" text-anchor="start">
+    <text x="62" y="137.05" font-size="53" font-weight="bold" fill="#141511">默认很讲究，<tspan x="62" dy="64.66" data-paragraph-soft-break="0" data-paragraph-line-break="1">切换只要一句话。</tspan></text>
+    <text x="792" y="129.85" font-size="21" font-weight="normal" fill="#565952">默认：type 英文 + 中文 subject。<tspan x="792" dy="35.28" data-paragraph-soft-break="0" data-paragraph-line-break="1">说一句「用英文」或「自由格式」，</tspan><tspan x="792" dy="35.28" data-paragraph-soft-break="0" data-paragraph-line-break="1">就能换到你的团队习惯。</tspan></text>
+  </g>
+  <g id="type-index" data-pptx-bounds="63.45 252 679.1 327.96">
+    <text x="64" y="264.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="1" font-weight="bold" font-style="normal" fill="#2846E8">CONVENTIONAL COMMIT TYPES / 11</text>
+    <line x1="64" y1="286" x2="742" y2="286" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+    <text x="64" y="317.95" font-size="27" font-family="Consolas" text-anchor="start" letter-spacing="-0.4" font-weight="bold" font-style="normal" fill="#2846E8">feat</text>
+    <text x="64" y="343.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">新功能</text>
+    <text x="246" y="317.95" font-size="27" font-family="Consolas" text-anchor="start" letter-spacing="-0.4" font-weight="bold" font-style="normal" fill="#141511">fix</text>
+    <text x="246" y="343.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">修 bug</text>
+    <text x="428" y="317.95" font-size="27" font-family="Consolas" text-anchor="start" letter-spacing="-0.4" font-weight="bold" font-style="normal" fill="#141511">docs</text>
+    <text x="428" y="343.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">文档</text>
+    <text x="610" y="317.95" font-size="27" font-family="Consolas" text-anchor="start" letter-spacing="-0.4" font-weight="bold" font-style="normal" fill="#141511">style</text>
+    <text x="610" y="343.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">格式</text>
+    <line x1="64" y1="360" x2="742" y2="360" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+    <text x="64" y="391.95" font-size="27" font-family="Consolas" text-anchor="start" letter-spacing="-0.4" font-weight="bold" font-style="normal" fill="#141511">refactor</text>
+    <text x="64" y="417.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">重构</text>
+    <text x="246" y="391.95" font-size="27" font-family="Consolas" text-anchor="start" letter-spacing="-0.4" font-weight="bold" font-style="normal" fill="#141511">perf</text>
+    <text x="246" y="417.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">性能</text>
+    <text x="428" y="391.95" font-size="27" font-family="Consolas" text-anchor="start" letter-spacing="-0.4" font-weight="bold" font-style="normal" fill="#141511">test</text>
+    <text x="428" y="417.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">测试</text>
+    <text x="610" y="391.95" font-size="27" font-family="Consolas" text-anchor="start" letter-spacing="-0.4" font-weight="bold" font-style="normal" fill="#141511">build</text>
+    <text x="610" y="417.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">构建 / 依赖</text>
+    <line x1="64" y1="434" x2="742" y2="434" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+    <text x="64" y="465.95" font-size="27" font-family="Consolas" text-anchor="start" letter-spacing="-0.4" font-weight="bold" font-style="normal" fill="#141511">ci</text>
+    <text x="64" y="491.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">CI 配置</text>
+    <text x="246" y="465.95" font-size="27" font-family="Consolas" text-anchor="start" letter-spacing="-0.4" font-weight="bold" font-style="normal" fill="#141511">chore</text>
+    <text x="246" y="491.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">杂务</text>
+    <text x="428" y="465.95" font-size="27" font-family="Consolas" text-anchor="start" letter-spacing="-0.4" font-weight="bold" font-style="normal" fill="#141511">revert</text>
+    <text x="428" y="491.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#565952">回滚</text>
+    <line x1="64" y1="508" x2="742" y2="508" fill="none" stroke="#D3D1C7" stroke-width="1.1" stroke-opacity="1" />
+    <text x="64" y="542.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#2B2D28">scope 只在能从目录结构可靠推断时出现；拿不准，就省略。<tspan x="64" dy="31.16" data-paragraph-soft-break="0" data-paragraph-line-break="1">默认不写 body——多变更收进 subject，细节放独立理由。</tspan></text>
+  </g>
+  <g id="syntax-card" data-pptx-bounds="792 244 424 370">
+    <rect x="792" y="244" width="424" height="370" fill="#2846E8" stroke="none" />
+    <text x="824" y="280.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="1.5" font-weight="normal" font-style="normal" fill="#FFFFFF" fill-opacity="0.8">DEFAULT SYNTAX</text>
+    <text x="822" y="341.4" font-size="44" font-family="Consolas" text-anchor="start" letter-spacing="-0.5" font-weight="bold" font-style="normal" fill="#FFFFFF">feat(auth):</text>
+    <text x="822" y="404" font-size="40" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">增加邮箱登录</text>
+    <line x1="824" y1="446" x2="1184" y2="446" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.4" />
+    <text x="824" y="480.025" font-size="16.5" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#DDEB5B">type</text>
+    <text x="926" y="480.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">英文小写</text>
+    <text x="824" y="520.025" font-size="16.5" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#DDEB5B">scope</text>
+    <text x="926" y="520.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">可靠推断才带</text>
+    <text x="824" y="560.025" font-size="16.5" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#DDEB5B">subject</text>
+    <text x="926" y="560.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#FFFFFF">中文短句</text>
+  </g>
+  <g id="folio" data-pptx-role="footer" data-pptx-bounds="63.5 675.5 1153 30.5">
+    <line x1="64" y1="676" x2="1216" y2="676" fill="none" stroke="#D3D1C7" stroke-width="1" stroke-opacity="1" />
+    <text x="64" y="700.75" font-size="15" font-family="Consolas" text-anchor="start" letter-spacing="0.7" font-weight="normal" font-style="normal" fill="#565952">COMMIT MESSAGE ASSISTANT / A READ-ONLY COMMIT RITUAL</text>
+    <text x="1216" y="700.75" font-size="15" font-family="Consolas" text-anchor="end" letter-spacing="0.6" font-weight="normal" font-style="normal" fill="#141511">10 / 13</text>
+  </g>
+</svg>
