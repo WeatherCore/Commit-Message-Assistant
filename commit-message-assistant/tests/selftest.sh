@@ -157,6 +157,128 @@ run_py . > "$TMP/out6.txt" 2>&1
 check "场景6 冲突分组"               '=== 合并冲突 ==='                        "$TMP/out6.txt"
 check "场景6 冲突文件标记"           '## \[冲突\] conflict\.txt'               "$TMP/out6.txt"
 check "场景6 WARN 提醒"              'WARN: 1 个文件存在未解决的合并冲突'        "$TMP/out6.txt"
+check_not "场景6 冲突文件不进修改组"  '## \[修改\] conflict\.txt'               "$TMP/out6.txt"
+
+# --- 场景 7：改名 + 内容改动（-M 紧凑 diff，不得整份重贴成 new file） ---
+R7="$TMP/r7"
+mkdir -p "$R7" && cd "$R7" || exit 1
+git init -q .
+for i in $(seq 1 30); do echo "line $i"; done > old.py
+git add old.py && git -c user.name=t -c user.email=t@t commit -qm init
+git mv old.py new.py
+printf '# added\n' >> new.py
+run_py . > "$TMP/out7.txt" 2>&1
+check     "场景7 改名紧凑 diff"        'rename from old\.py'                 "$TMP/out7.txt"
+check     "场景7 改名带改动行"         '^\+# added'                          "$TMP/out7.txt"
+check_not "场景7 不再整份 new file"     'new file mode'                      "$TMP/out7.txt"
+
+# --- 场景 7B：文件名含 [ ] 等 pathspec 元字符时按字面量匹配，不串到别的文件 ---
+R7B="$TMP/r7b"
+mkdir -p "$R7B" && cd "$R7B" || exit 1
+git init -q .
+printf 'x\n' > 'a[b].txt'; printf 'x\n' > ab.txt
+git add . && git -c user.name=t -c user.email=t@t commit -qm init
+printf 'from-bracket\n' >> 'a[b].txt'; printf 'from-plain\n' >> ab.txt
+run_py . > "$TMP/out7b.txt" 2>&1
+# a[b].txt 的 diff 区块不得串进 ab.txt 的改动内容
+awk '/^## \[修改\] a\[b\]\.txt/{f=1;next}/^## /{f=0}f' "$TMP/out7b.txt" > "$TMP/out7b_bracket.txt"
+check     "场景7B 字面路径自身改动"   'from-bracket'                        "$TMP/out7b_bracket.txt"
+check_not "场景7B 不串入通配匹配文件"  'from-plain'                          "$TMP/out7b_bracket.txt"
+
+# --- 场景 8：文本 diff 含 Binary files 字样不得误判为二进制 ---
+R8="$TMP/r8"
+mkdir -p "$R8" && cd "$R8" || exit 1
+git init -q .
+git -c user.name=t -c user.email=t@t commit -q --allow-empty -m init
+printf 'Binary files a/x and b/x differ\n' > notes.txt
+git add notes.txt && git -c user.name=t -c user.email=t@t commit -qm notes
+printf 'GIT binary patch\n' >> notes.txt
+run_py . > "$TMP/out8.txt" 2>&1
+check     "场景8 文本含二进制字样不误判" '## \[修改\] notes\.txt'             "$TMP/out8.txt"
+check_not "场景8 不标 binary"           'notes\.txt  (binary)'               "$TMP/out8.txt"
+
+# --- 场景 9：审批提交（apply_commits.py）双要件与安全不变量 ---
+APPLY="$ROOT/scripts/apply_commits.py"
+if command -v cygpath >/dev/null 2>&1; then APPLY_ARG="$(cygpath -w "$APPLY")"; else APPLY_ARG="$APPLY"; fi
+run_apply() { PYTHONIOENCODING=utf-8 "$PYTHON" "$APPLY_ARG" "$@"; }
+R9="$TMP/r9"
+mkdir -p "$R9" && cd "$R9" || exit 1
+git init -q .
+printf 'one\n' > a.txt; printf 'two\n' > b.txt
+git add . && git -c user.name=t -c user.email=t@t commit -qm init
+printf 'a2\n' >> a.txt; printf 'b2\n' >> b.txt; printf 'new\n' > c.txt
+HEAD_BEFORE="$(git rev-parse HEAD)"
+
+run_apply --path a.txt --message "fix: 改 a" . > "$TMP/apply_noapprove.txt" 2>&1
+check "场景9 无审批语义拒绝"          'ABORT: 缺少要件①'                    "$TMP/apply_noapprove.txt"
+if [ "$(git rev-parse HEAD)" = "$HEAD_BEFORE" ] && [ -z "$(git diff --cached --name-only)" ]; then
+  echo "PASS: 场景9 无审批零写操作"; PASSED=$((PASSED + 1))
+else
+  echo "FAIL: 场景9 无审批却改了仓库"; FAILED=$((FAILED + 1))
+fi
+
+run_apply --approve . > "$TMP/apply_notarget.txt" 2>&1
+check "场景9 无明确目标拒绝"          'ABORT: 缺少要件②'                    "$TMP/apply_notarget.txt"
+
+run_apply --approve --path a.txt --message "fix: 改 a" . > "$TMP/apply_ok.txt" 2>&1
+check "场景9 显式路径提交成功"        '^OK: .*fix: 改 a'                    "$TMP/apply_ok.txt"
+check "场景9 报告剩余未提交"          'REMAIN: 2'                          "$TMP/apply_ok.txt"
+if [ "$(git log -1 --format=%s)" = "fix: 改 a" ] && git show --name-only --format='' HEAD | grep -qx 'a.txt' && ! git show --name-only --format='' HEAD | grep -qx 'b.txt'; then
+  echo "PASS: 场景9 只提交点名文件"; PASSED=$((PASSED + 1))
+else
+  echo "FAIL: 场景9 提交范围不对"; FAILED=$((FAILED + 1))
+fi
+
+# 已有未授权暂存改动 → 停手不连带提交
+printf 'dirty\n' >> b.txt; git add b.txt
+run_apply --approve --path c.txt --message "feat: 加 c" . > "$TMP/apply_unrelated.txt" 2>&1
+check "场景9 未授权暂存即停手"        'ABORT: 暂存区已有授权集之外'          "$TMP/apply_unrelated.txt"
+if ! git show --name-only --format='' HEAD | grep -qx 'c.txt'; then
+  echo "PASS: 场景9 未授权时未提交 c"; PASSED=$((PASSED + 1))
+else
+  echo "FAIL: 场景9 未授权却提交了 c"; FAILED=$((FAILED + 1))
+fi
+git reset -q HEAD -- b.txt
+
+# 多组串行 + hook 拒绝即停（不重试、不 --no-verify、后续组不执行）
+printf '#!/bin/sh\necho "blocked by hook" >&2\nexit 1\n' > .git/hooks/pre-commit
+chmod +x .git/hooks/pre-commit
+printf '[{"name":"组一","message":"fix: 改 b","paths":["b.txt"]},{"name":"组二","message":"feat: 加 c","paths":["c.txt"]}]' > "$TMP/plan.json"
+PLAN_ARG="$(cygpath -w "$TMP/plan.json" 2>/dev/null || echo "$TMP/plan.json")"
+run_apply --approve --all --groups-json "$PLAN_ARG" . > "$TMP/apply_hook.txt" 2>&1
+check "场景9 hook 拒绝即停"           'ABORT: git commit 失败'               "$TMP/apply_hook.txt"
+check "场景9 转述 git 报错"           'blocked by hook'                    "$TMP/apply_hook.txt"
+if ! git show --name-only --format='' HEAD | grep -qx 'c.txt'; then
+  echo "PASS: 场景9 失败后后续组不执行"; PASSED=$((PASSED + 1))
+else
+  echo "FAIL: 场景9 失败后仍执行了后续组"; FAILED=$((FAILED + 1))
+fi
+rm -f .git/hooks/pre-commit
+
+# 去掉 hook，逐组提交成功（--group 只提交指定组）
+git reset -q -- b.txt 2>/dev/null || true
+run_apply --approve --group 2 --groups-json "$PLAN_ARG" . > "$TMP/apply_group2.txt" 2>&1
+check "场景9 按组提交成功"            'OK: .*feat: 加 c  \[建议提交 2\]'     "$TMP/apply_group2.txt"
+if [ "$(git log -1 --format=%s)" = "feat: 加 c" ] && [ -n "$(git status --porcelain | grep b.txt)" ]; then
+  echo "PASS: 场景9 组2提交且组1未动"; PASSED=$((PASSED + 1))
+else
+  echo "FAIL: 场景9 按组提交范围不对"; FAILED=$((FAILED + 1))
+fi
+
+# 改名配对：只点名新路径也能提交为纯改名（旧路径删除被自动补入）
+R9B="$TMP/r9b"
+mkdir -p "$R9B" && cd "$R9B" || exit 1
+git init -q .
+for i in $(seq 1 30); do echo "line $i"; done > old.py
+git add old.py && git -c user.name=t -c user.email=t@t commit -qm init
+git mv old.py new.py && printf '# e\n' >> new.py
+run_apply --approve --path new.py --message "refactor: 重命名 old -> new" . > "$TMP/apply_rename.txt" 2>&1
+check "场景9 改名提交成功"            'OK: .*重命名 old'                    "$TMP/apply_rename.txt"
+if git show --name-status --format='' HEAD | grep -q '^R.*old\.py.*new\.py'; then
+  echo "PASS: 场景9 改名提交为 R 而非 A+D"; PASSED=$((PASSED + 1))
+else
+  echo "FAIL: 场景9 改名提交退化"; FAILED=$((FAILED + 1))
+fi
 
 # --- 只读性断言：脚本运行前后 git 状态必须一致 ---
 if diff -q "$TMP/status_before1.txt" "$TMP/status_after1.txt" > /dev/null 2>&1; then
