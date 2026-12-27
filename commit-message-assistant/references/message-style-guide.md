@@ -81,9 +81,11 @@ feat(data): 按年份切分数据为 2015–2024 共 10 份 JSON
 - 合并 message 的 type/scope 按组内主导变更取（规则同 commit-conventions.md 的"主导"原则）。
 
 ### 从建议到提交（审批协议，双要件缺一不可）
-用户审批后，技能可代为执行分组提交（本地 add + commit，永不 push）：
+用户审批后，技能可代为执行分组提交（本地 add + commit，永不 push）。**执行一律走 `scripts/apply_commits.py --approve`**，安全不变量由脚本机械核对，不靠口头遵守：
 - **要件 ①审批语义**：用户明确表示"已经仔细审批了，帮用户提交吧"或同等明确表述；**要件 ②明确目标**：点名文件路径、点名建议组编号（"提交建议 1 和 3"）或"全部"。缺任一件 → 不猜目标，重生清单请用户点名。
-- 执行按建议编号逐组串行：`git add <点名路径>`（严禁 `-A` / `.`）→ `git diff --cached --name-status` 核对暂存集 == 授权集（不一致即停手报告，不代 reset）→ `git commit -m "<该组合并 message>"` → 报告 hash。
+- 把本节的建议组写成临时 JSON 计划：`[{"name":"建议提交 1","message":"<该组合并 message>","paths":["<组内逐路径>"]}]`
+- 执行：`python scripts/apply_commits.py --approve --group 1 3 --groups-json <计划.json> <仓库路径>`；"全部"用 `--approve --all --groups-json <计划.json>`；按路径点名单组用 `--approve --path <路径> --message "<message>" <仓库路径>`
+- 脚本内部强制：只 add 显式路径（严禁 `-A` / `.`；改名自动补旧路径）→ 暂存区已有授权集之外改动即 `ABORT`（不代 reset）→ add 后核对暂存集 == 授权集（不一致即停手）→ `git commit -m "<该组合并 message>"` → 逐组 `OK: <hash> <oneline>  [<组名>]` 与 `REMAIN: <剩余未提交数>`。
 - commit 失败（如 pre-commit hook）→ 原样转述 git 报错并停手，严禁 `--no-verify`；某组失败即停，后续组不执行。
 - push / tag / amend / force 永久不在豁免范围内，无论用户如何表述都提醒手动执行。
 
