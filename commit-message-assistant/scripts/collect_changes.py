@@ -41,21 +41,35 @@ OUTLIER_NOTE = "  [相似组，离群，已详列]"
 # Windows 编码：强制 git 输出 UTF-8
 _GIT_ENV = dict(os.environ)
 _GIT_ENV.setdefault("GIT_EDITOR", "true")
+# 路径按字面量解释：文件名含 * ? [ ] 时不被 pathspec 当通配
+_GIT_ENV["GIT_LITERAL_PATHSPECS"] = "1"
 if sys.platform == "win32":
     _GIT_ENV["LC_ALL"] = "C.UTF-8"
     _GIT_ENV.setdefault("LANG", "en_US.UTF-8")
 
 
+def resolve_target(arg):
+    """Windows 下把 Git Bash 风格路径（/d/1/repo）转成原生路径（D:/1/repo）。
+    之前在真实使用中传 /d/1/Find-Bugs 给 python 会触发 NotADirectoryError。"""
+    if sys.platform == "win32" and re.match(r"^/[A-Za-z]/", arg):
+        return arg[1].upper() + ":/" + arg[3:]
+    return arg
+
+
 def git(args, cwd):
-    p = subprocess.run(
-        ["git"] + args,
-        cwd=cwd,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        env=_GIT_ENV,
-    )
+    try:
+        p = subprocess.run(
+            ["git"] + args,
+            cwd=cwd,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            env=_GIT_ENV,
+        )
+    except OSError as e:
+        # 例如 cwd 不存在（WinError 267）或未安装 git：不抛 Traceback，交给上层判非仓库
+        return 1, "", str(e)
     return p.returncode, p.stdout, p.stderr
 
 
@@ -153,13 +167,24 @@ def maybe_group_banner(path, groups, printed):
     return grp
 
 
-def diff_for(path, cwd):
-    """返回 (body, is_binary)。body 为 git diff 文本或空串。"""
-    rc, out, _ = git(["diff", "HEAD", "--", path], cwd)
+def diff_for(paths, cwd):
+    """返回 (body, is_binary)。paths 为一个或多个仓库相对路径（改名传 [旧, 新]）。
+
+    两个修复点：
+    1. 统一带 -M 且把改名新旧路径都作为 pathspec 传给 git —— 只传新路径（且不带 -M）时，
+       `git diff HEAD -- new` 会把改名文件当成整份新文件输出（new file mode），
+       改名 + 少量改动也被整份重贴，且无法看出是改名。
+    2. 二进制用 `--numstat` 的 `-\t-\t` 判定，不再在 diff 文本里搜 "Binary files"：
+       文本 diff 若恰好新增/删除了含该字样的行（如修改本脚本自身），会被误判为二进制。
+    """
+    rc, ns_out, _ = git(["diff", "-M", "HEAD", "--numstat", "-z", "--"] + paths, cwd)
     if rc != 0:
         return "", False
-    if "Binary files" in out or "GIT binary patch" in out:
+    if any(rec.startswith("-\t-\t") for rec in ns_out.split("\0") if rec):
         return "", True
+    rc, out, _ = git(["diff", "-M", "HEAD", "--"] + paths, cwd)
+    if rc != 0:
+        return "", False
     return out, False
 
 
@@ -311,7 +336,7 @@ def collect(cwd):
     for entry in mods_sorted:
         p = entry[0]
         grp = maybe_group_banner(p, mods_groups, printed_mods)
-        body, b = diff_for(p, cwd)
+        body, b = diff_for([p], cwd)
         if b:
             print(f"\n## [修改] {p}  (binary)")
             print("(binary, 内容跳过)")
@@ -352,7 +377,8 @@ def collect(cwd):
     rens_ln = {}  # 成员 diff 行数缓存；代表按字母序先遍历，离群判断时必已就位
     for old, new in rens_sorted:
         grp = maybe_group_banner(new, rens_groups, printed_rens)
-        body, b = diff_for(new, cwd)
+        # 改名必须同时传旧、新路径并带 -M，才能得到 "rename from/to + 改动行" 的紧凑 diff
+        body, b = diff_for([old, new], cwd)
         if b:
             print(f"\n## [改名] {old} -> {new}  (binary)")
             print("(binary, 内容跳过)")
@@ -382,5 +408,8 @@ def collect(cwd):
 
 
 if __name__ == "__main__":
-    cwd = sys.argv[1] if len(sys.argv) > 1 else os.getcwd()
+    cwd = resolve_target(sys.argv[1]) if len(sys.argv) > 1 else os.getcwd()
+    if not os.path.isdir(cwd):
+        print(f"BAD_PATH: 目标目录不存在: {sys.argv[1] if len(sys.argv) > 1 else cwd}")
+        sys.exit(0)
     collect(cwd)
